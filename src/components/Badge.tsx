@@ -22,9 +22,9 @@ export const Badge: React.FC<BadgeProps> = ({
   if (variant === "hot") {
     return (
       <span
-        className={`inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-rose-500/90 via-pink-500/90 to-purple-600/90 border border-white/35 text-white font-extrabold shadow-[0_4px_14px_rgba(244,63,94,0.45),inset_0_1px_0_rgba(255,255,255,0.45)] ${sizeClasses} ${className}`}
+        className={`inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-amber-500/90 via-orange-500/90 to-rose-500/90 border border-white/45 text-white font-extrabold shadow-[0_4px_16px_rgba(249,115,22,0.45),inset_0_1.5px_0_rgba(255,255,255,0.58)] ${sizeClasses} ${className}`}
       >
-        <Flame className="w-3.5 h-3.5 text-amber-200 fill-amber-200" />
+        <Flame className="w-3.5 h-3.5 text-amber-100 fill-amber-100" />
         {children}
       </span>
     );
@@ -65,9 +65,9 @@ export const Badge: React.FC<BadgeProps> = ({
   if (variant === "status") {
     return (
       <span
-        className={`inline-flex items-center gap-1.5 rounded-full bg-cyan-950/80 border border-cyan-300/45 text-cyan-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)] ${sizeClasses} ${className}`}
+        className={`inline-flex items-center gap-1.5 rounded-full bg-teal-950/80 border border-teal-300/50 text-teal-100 shadow-[inset_0_1.5px_0_rgba(255,255,255,0.38)] ${sizeClasses} ${className}`}
       >
-        <span className="w-1.5 h-1.5 rounded-full bg-cyan-300 animate-ping" />
+        <span className="w-1.5 h-1.5 rounded-full bg-teal-300 animate-ping" />
         {children}
       </span>
     );
@@ -75,7 +75,7 @@ export const Badge: React.FC<BadgeProps> = ({
 
   return (
     <span
-      className={`inline-flex items-center rounded-full bg-slate-900/75 border border-white/20 text-sky-100 font-medium shadow-[inset_0_1px_0_rgba(255,255,255,0.26)] ${sizeClasses} ${className}`}
+      className={`inline-flex items-center rounded-full bg-white/[0.12] border border-white/25 text-teal-50 font-medium shadow-[inset_0_1.5px_0_rgba(255,255,255,0.38)] ${sizeClasses} ${className}`}
     >
       {children}
     </span>

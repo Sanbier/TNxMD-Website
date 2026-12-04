@@ -47,15 +47,15 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({
       url: merged.telegram,
       icon: TelegramIcon,
       hoverStyle:
-        "hover:border-cyan-300/60 hover:bg-cyan-400/15 hover:text-cyan-200 hover:shadow-[0_4px_18px_rgba(0,240,255,0.28)]",
-      iconColor: "text-cyan-300",
+        "hover:border-teal-300/60 hover:bg-teal-400/15 hover:text-teal-200 hover:shadow-[0_4px_18px_rgba(45,212,191,0.3)]",
+      iconColor: "text-teal-300",
     },
     {
       name: "Zalo",
       url: merged.zalo,
       icon: ZaloIcon,
       hoverStyle:
-        "hover:border-sky-300/60 hover:bg-sky-400/15 hover:text-sky-200 hover:shadow-[0_4px_18px_rgba(56,189,248,0.28)]",
+        "hover:border-sky-300/60 hover:bg-sky-400/15 hover:text-sky-200 hover:shadow-[0_4px_18px_rgba(56,189,248,0.3)]",
       iconColor: "text-sky-300",
     },
     {
@@ -63,8 +63,8 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({
       url: merged.managerTelegram,
       icon: TelegramIcon,
       hoverStyle:
-        "hover:border-fuchsia-300/60 hover:bg-fuchsia-400/15 hover:text-fuchsia-200 hover:shadow-[0_4px_18px_rgba(217,70,239,0.28)]",
-      iconColor: "text-fuchsia-300",
+        "hover:border-indigo-300/60 hover:bg-indigo-400/15 hover:text-indigo-200 hover:shadow-[0_4px_18px_rgba(129,140,248,0.3)]",
+      iconColor: "text-indigo-300",
     },
   ];
 
@@ -80,7 +80,7 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({
             target="_blank"
             rel="noopener noreferrer"
             title={`Kết nối ${item.name}`}
-            className={`flex items-center gap-2 rounded-xl bg-white/[0.06] border border-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] text-slate-200 transition-all duration-200 active:scale-95 ${item.hoverStyle} ${sizeMap[size]}`}
+            className={`flex items-center gap-2 rounded-xl bg-gradient-to-b from-white/[0.12] to-white/[0.04] border border-white/20 shadow-[inset_0_1px_0_rgba(255,255,255,0.36)] text-slate-100 transition-all duration-200 active:scale-95 ${item.hoverStyle} ${sizeMap[size]}`}
           >
             <Icon className={`${iconSizeMap[size]} ${item.iconColor}`} />
             {showLabel && <span className="font-semibold tracking-wide">{item.name}</span>}

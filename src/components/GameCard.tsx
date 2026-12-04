@@ -80,7 +80,7 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
               <Star className="w-2.5 h-2.5 fill-amber-300 shrink-0" />
               <span>{game.rating.toFixed(1)}</span>
             </span>
-            <span className="min-w-0 font-mono text-cyan-200 bg-slate-950/85 border border-white/20 px-1 sm:px-1.5 py-0.5 rounded-md font-semibold truncate shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
+            <span className="min-w-0 font-mono text-teal-200 bg-slate-950/85 border border-white/25 px-1 sm:px-1.5 py-0.5 rounded-md font-semibold truncate shadow-[inset_0_1px_0_rgba(255,255,255,0.28)]">
               {game.version}
             </span>
           </div>
@@ -91,24 +91,24 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
           <div>
             {/* Specular iOS Badge + Genre */}
             <div className="flex items-center gap-2 flex-wrap mb-1.5">
-              <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-cyan-950/75 border border-cyan-300/40 text-cyan-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.28)]">
-                <Smartphone className="w-3 h-3 text-cyan-300" />
+              <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-teal-950/75 border border-teal-300/45 text-teal-100 shadow-[inset_0_1px_0_rgba(255,255,255,0.34)]">
+                <Smartphone className="w-3 h-3 text-teal-300" />
                 iOS
               </span>
               {isMaintenance && (
-                <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-amber-950/80 border border-amber-400/50 text-amber-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.25)]">
+                <span className="inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider bg-amber-950/80 border border-amber-400/50 text-amber-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)]">
                   <span className="w-1.5 h-1.5 rounded-full bg-amber-300 animate-pulse" />
                   Đang Bảo Trì
                 </span>
               )}
-              <span className="text-xs text-sky-200/85 font-medium truncate max-w-[200px] sm:max-w-none">
+              <span className="text-xs text-teal-100/85 font-medium truncate max-w-[200px] sm:max-w-none">
                 {game.genre}
               </span>
             </div>
 
             {/* Title */}
             <Link href={`/game/${game.slug}`} className="block">
-              <h3 className="text-base sm:text-lg md:text-xl font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:via-sky-200 group-hover:to-cyan-300 transition-colors tracking-tight font-gaming leading-tight truncate">
+              <h3 className="text-base sm:text-lg md:text-xl font-bold text-white group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-white group-hover:via-teal-200 group-hover:to-sky-300 transition-colors tracking-tight font-gaming leading-tight truncate">
                 {game.title}
               </h3>
             </Link>
@@ -129,7 +129,7 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
                 className={
                   isMaintenance
                     ? "text-amber-300 font-semibold"
-                    : "text-sky-300 font-medium"
+                    : "text-teal-300 font-medium"
                 }
               >
                 {game.releaseDate}
@@ -138,7 +138,7 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
                 <>
                   <span className="hidden sm:inline text-white/30">•</span>
                   <span className="hidden sm:inline-flex items-center gap-1 text-slate-300">
-                    <Eye className="w-3 h-3 text-cyan-300" />
+                    <Eye className="w-3 h-3 text-teal-300" />
                     {game.views}
                   </span>
                 </>
@@ -150,7 +150,7 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
                 href={game.contactUrl || "https://apps.apple.com"}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-3 py-2 sm:py-1.5 rounded-xl text-xs sm:text-[11px] font-bold text-slate-100 glass-btn-secondary hover:text-cyan-200 active:scale-95 flex items-center gap-1.5 min-h-[36px]"
+                className="px-3 py-2 sm:py-1.5 rounded-xl text-xs sm:text-[11px] font-bold text-slate-100 glass-btn-secondary hover:text-teal-200 active:scale-95 flex items-center gap-1.5 min-h-[36px]"
                 title="Chuyển đến App Store"
                 onClick={() =>
                   showToast(
@@ -160,7 +160,7 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
                   )
                 }
               >
-                <Apple className="w-3.5 h-3.5 text-cyan-300" />
+                <Apple className="w-3.5 h-3.5 text-teal-300" />
                 <span>AppStore</span>
               </a>
 

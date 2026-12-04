@@ -70,7 +70,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#05070f",
+  themeColor: "#04070c",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
@@ -97,7 +97,7 @@ export default function RootLayout({
         />
         <link rel="dns-prefetch" href="https://is1-ssl.mzstatic.com" />
       </head>
-      <body className="min-h-screen bg-[#05070f] pb-20 sm:pb-0 text-slate-100 flex flex-col antialiased selection:bg-cyan-500/40 selection:text-white font-sans">
+      <body className="min-h-screen bg-[#04070c] pb-20 sm:pb-0 text-slate-100 flex flex-col antialiased selection:bg-teal-400/35 selection:text-white font-sans">
         <ViewportZoomLock />
 
         {/* Fixed Multi-Radial Aurora Light Stage (0 Gaussian Blur Passes, powers real Glassmorphism 2.0 refraction) */}

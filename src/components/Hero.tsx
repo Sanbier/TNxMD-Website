@@ -148,12 +148,12 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
           {/* Compact Top 6 Header Bar */}
           <div className="flex items-center justify-between gap-3 px-1 pb-2.5 sm:pb-3.5">
             <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
-              <span className="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-gradient-to-br from-orange-400/25 via-rose-500/20 to-purple-500/25 border border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4),0_0_14px_rgba(249,115,22,0.28)] shrink-0">
-                <Flame className="w-4 h-4 text-orange-300 fill-orange-400/35" />
+              <span className="inline-flex items-center justify-center w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-gradient-to-br from-amber-400/25 via-rose-500/20 to-teal-400/25 border border-white/30 shadow-[inset_0_1.5px_0_rgba(255,255,255,0.5),0_0_16px_rgba(251,146,60,0.3)] shrink-0">
+                <Flame className="w-4 h-4 text-amber-300 fill-amber-400/35" />
               </span>
               <h1 className="text-sm sm:text-xl md:text-2xl font-extrabold uppercase tracking-tight text-white font-gaming truncate">
                 Top 6{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-200 via-sky-200 to-cyan-300">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-teal-200 to-sky-300">
                   Siêu Phẩm HOT
                 </span>
               </h1>
@@ -174,8 +174,8 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
                     }}
                     className={`h-1.5 rounded-full transition-all duration-500 ${
                       isActive
-                        ? "w-5 sm:w-6 bg-gradient-to-r from-sky-300 to-cyan-300 shadow-[0_0_10px_rgba(56,189,248,0.8)]"
-                        : "w-1.5 bg-white/25 hover:bg-white/55"
+                        ? "w-5 sm:w-6 bg-gradient-to-r from-teal-300 to-sky-300 shadow-[0_0_12px_rgba(45,212,191,0.85)]"
+                        : "w-1.5 bg-white/30 hover:bg-white/60"
                     }`}
                   />
                 );
@@ -221,8 +221,8 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
                   }}
                   className={`group relative min-w-0 h-full rounded-xl sm:rounded-2xl overflow-hidden cursor-pointer outline-none active:scale-[0.99] ${
                     isActive
-                      ? "border border-cyan-300/65 shadow-[0_14px_38px_-6px_rgba(0,0,0,0.7),0_0_26px_rgba(56,189,248,0.32)]"
-                      : "border border-white/20 hover:border-sky-300/45 shadow-[0_6px_18px_rgba(0,0,0,0.45)]"
+                      ? "border border-teal-200/70 shadow-[0_16px_42px_-6px_rgba(0,0,0,0.75),0_0_30px_rgba(45,212,191,0.32)]"
+                      : "border border-white/25 hover:border-teal-200/50 shadow-[0_6px_18px_rgba(0,0,0,0.48)]"
                   }`}
                 >
                   {/* Glass Specular Inner Rim Overlay */}
@@ -230,8 +230,8 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
                     aria-hidden="true"
                     className={`absolute inset-0 z-20 rounded-xl sm:rounded-2xl pointer-events-none transition-shadow duration-500 ${
                       isActive
-                        ? "shadow-[inset_0_1.5px_0_0_rgba(255,255,255,0.48),inset_1px_0_0_0_rgba(125,211,252,0.22),inset_0_-1px_0_0_rgba(56,189,248,0.18)]"
-                        : "shadow-[inset_0_1px_0_0_rgba(255,255,255,0.32),inset_1px_0_0_0_rgba(255,255,255,0.1)]"
+                        ? "shadow-[inset_0_1.5px_0_0_rgba(255,255,255,0.62),inset_1px_0_0_0_rgba(153,246,228,0.28),inset_0_-1px_0_0_rgba(45,212,191,0.25)]"
+                        : "shadow-[inset_0_1.5px_0_0_rgba(255,255,255,0.38),inset_1px_0_0_0_rgba(255,255,255,0.14)]"
                     }`}
                   />
 
@@ -283,11 +283,11 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
                         : "opacity-0 -translate-y-2"
                     }`}
                   >
-                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-extrabold uppercase tracking-wider bg-gradient-to-r from-orange-500/90 to-rose-500/90 text-white border border-white/35 shadow-[0_4px_14px_rgba(244,63,94,0.4),inset_0_1px_0_rgba(255,255,255,0.45)]">
+                    <span className="inline-flex items-center gap-1 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-extrabold uppercase tracking-wider bg-gradient-to-r from-amber-500/90 via-orange-500/90 to-rose-500/90 text-white border border-white/45 shadow-[0_4px_16px_rgba(249,115,22,0.42),inset_0_1.5px_0_rgba(255,255,255,0.58)]">
                       <Flame className="w-3 h-3 fill-white" />
                       HOT #{idx + 1}
                     </span>
-                    <span className="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-mono font-semibold bg-slate-950/80 text-cyan-200 border border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.3)]">
+                    <span className="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-mono font-semibold bg-slate-950/75 text-teal-200 border border-white/30 shadow-[inset_0_1px_0_rgba(255,255,255,0.4)]">
                       {item.version}
                     </span>
                   </div>
@@ -320,7 +320,7 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
                   >
                     <span className="inline-flex items-center gap-1 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-bold text-white glass-btn-primary">
                       <span>Xem Chi Tiết</span>
-                      <ArrowUpRight className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-cyan-100" />
+                      <ArrowUpRight className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-teal-50" />
                     </span>
                   </div>
                 </div>

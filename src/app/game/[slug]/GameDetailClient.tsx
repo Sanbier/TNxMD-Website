@@ -152,16 +152,16 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
           className="object-cover object-center opacity-80"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-t from-[#05070f] via-[#05070f]/60 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#05070f]/90 via-transparent to-[#05070f]/75" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#04070c] via-[#04070c]/60 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#04070c]/90 via-transparent to-[#04070c]/75" />
 
-        {/* Top Floating Frosted Glass Back Button */}
+        {/* Top Floating Liquid Glass Back Button */}
         <div className="absolute top-5 left-4 sm:left-8 z-20">
           <Link
             href="/#catalog"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-pill-2 hover:bg-white/[0.15] text-xs sm:text-sm font-bold text-white transition-all shadow-[0_6px_20px_rgba(0,0,0,0.5)] active:scale-95"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-pill-2 hover:bg-white/[0.16] text-xs sm:text-sm font-bold text-white transition-all shadow-[0_6px_20px_rgba(0,0,0,0.5)] active:scale-95"
           >
-            <ArrowLeft className="w-4 h-4 text-cyan-300" />
+            <ArrowLeft className="w-4 h-4 text-teal-300" />
             <span>Quay Lại Kho Game</span>
           </Link>
         </div>
@@ -183,11 +183,11 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
           </h1>
 
           <div className="inline-flex items-center gap-x-2.5 sm:gap-x-3 gap-y-1.5 mt-3 px-3.5 py-2 rounded-2xl glass-pill-2 text-xs sm:text-sm text-slate-200 flex-wrap">
-            <span className="text-sky-200 font-semibold">{game.genre}</span>
+            <span className="text-teal-200 font-semibold">{game.genre}</span>
             <span aria-hidden="true" className="hidden sm:inline text-white/30">•</span>
             <span className="text-slate-200 font-medium flex items-center gap-1.5">
               <span>Version:</span>
-              <span className="font-mono text-cyan-200 font-bold bg-cyan-400/15 px-2 py-0.5 rounded-md border border-cyan-300/35">
+              <span className="font-mono text-teal-100 font-bold bg-teal-400/18 px-2 py-0.5 rounded-md border border-teal-300/40">
                 {game.version}
               </span>
             </span>
@@ -284,13 +284,13 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
                   >
                     <ChevronRight className="w-4 h-4" />
                   </button>
-                  <div className="absolute top-3 left-3 z-20 px-2.5 py-0.5 rounded-full bg-slate-950/75 border border-white/20 text-[10px] font-mono font-bold text-cyan-200">
+                  <div className="absolute top-3 left-3 z-20 px-2.5 py-0.5 rounded-full bg-slate-950/75 border border-white/25 text-[10px] font-mono font-bold text-teal-200">
                     {activeImageIndex + 1} / {allImages.length}
                   </div>
                 </>
               )}
 
-              <div className="absolute bottom-3 right-3 z-20 px-3 py-1 rounded-full glass-pill-2 text-[11px] font-semibold text-cyan-200 flex items-center gap-1.5 shadow-lg">
+              <div className="absolute bottom-3 right-3 z-20 px-3 py-1 rounded-full glass-pill-2 text-[11px] font-semibold text-teal-100 flex items-center gap-1.5 shadow-lg">
                 <span>Chạm xem toàn màn hình</span>
               </div>
             </div>
@@ -304,8 +304,8 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
                     onClick={() => setSelectedImage(img)}
                     className={`relative shrink-0 w-20 sm:w-24 h-14 sm:h-16 rounded-xl overflow-hidden border transition-all active:scale-95 ${
                       currentSelectedImage === img
-                        ? "border-cyan-300 shadow-[0_0_14px_rgba(0,240,255,0.45)] scale-105"
-                        : "border-white/15 opacity-75 hover:opacity-100"
+                        ? "border-teal-300 shadow-[0_0_16px_rgba(45,212,191,0.5)] scale-105"
+                        : "border-white/20 opacity-75 hover:opacity-100"
                     }`}
                   >
                     <Image
@@ -329,16 +329,16 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
               onPointerLeave={handleGlassSpotlightLeave}
               className="rounded-3xl glass-panel-2 glass-spotlight p-4 sm:p-5 space-y-3.5"
             >
-              <div className="flex items-center justify-between border-b border-white/[0.1] pb-3">
+              <div className="flex items-center justify-between border-b border-white/[0.12] pb-3">
                 <div className="flex items-center gap-2">
-                  <span className="p-1.5 rounded-lg bg-cyan-400/15 border border-cyan-300/35">
-                    <Zap className="w-4 h-4 text-cyan-300 animate-pulse" />
+                  <span className="p-1.5 rounded-lg bg-teal-400/18 border border-teal-300/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.35)]">
+                    <Zap className="w-4 h-4 text-teal-300 animate-pulse" />
                   </span>
                   <h2 className="text-base sm:text-lg font-bold text-white font-gaming tracking-wide uppercase">
                     Các Chức Năng Đặc Biệt
                   </h2>
                 </div>
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full glass-pill-2 text-cyan-200 whitespace-nowrap shrink-0">
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full glass-pill-2 text-teal-100 whitespace-nowrap shrink-0">
                   {game.features.length} Chức Năng
                 </span>
               </div>
@@ -348,12 +348,12 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
                   {game.features.map((feat, idx) => (
                     <div
                       key={idx}
-                      className="group/item p-2.5 px-3.5 rounded-xl bg-white/[0.045] hover:bg-white/[0.095] border border-white/[0.11] hover:border-cyan-300/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] transition-all duration-200 flex items-center gap-2.5 active:scale-[0.985]"
+                      className="group/item p-2.5 px-3.5 rounded-xl bg-gradient-to-r from-white/[0.065] to-white/[0.025] hover:from-teal-400/[0.12] hover:to-white/[0.06] border border-white/[0.13] hover:border-teal-300/45 shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] transition-all duration-200 flex items-center gap-2.5 active:scale-[0.985]"
                     >
-                      <span className="text-[10px] font-mono font-bold text-slate-400 group-hover/item:text-cyan-300 w-5 text-right shrink-0">
+                      <span className="text-[10px] font-mono font-bold text-slate-400 group-hover/item:text-teal-300 w-5 text-right shrink-0">
                         {String(idx + 1).padStart(2, "0")}
                       </span>
-                      <CheckCircle className="w-4 h-4 text-cyan-300 shrink-0" />
+                      <CheckCircle className="w-4 h-4 text-teal-300 shrink-0" />
                       <span className="text-xs sm:text-sm text-slate-100 font-semibold group-hover/item:text-white leading-snug">
                         {feat}
                       </span>
@@ -363,7 +363,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
 
                 {game.features.length > 7 && (
                   <div className="mt-3 pt-2.5 border-t border-white/[0.08] flex items-center justify-between text-[11px] text-slate-300">
-                    <span className="flex items-center gap-1 text-cyan-200/90 text-[11px]">
+                    <span className="flex items-center gap-1 text-teal-200/90 text-[11px]">
                       <span>↓ Cuộn hoặc vuốt để xem tiếp các chức năng</span>
                     </span>
                     <span className="font-mono text-[10px] text-slate-300">
@@ -378,7 +378,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
               href="/#catalog"
               className="w-full py-3 rounded-2xl glass-btn-secondary text-xs font-bold text-slate-100 hover:text-white flex items-center justify-center gap-2 active:scale-[0.98]"
             >
-              <ArrowLeft className="w-4 h-4 text-cyan-300" />
+              <ArrowLeft className="w-4 h-4 text-teal-300" />
               <span>Quay Lại Danh Sách Game</span>
             </Link>
           </div>
@@ -389,14 +389,14 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
           <div className="mt-14 pt-10 border-t border-white/[0.1]">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
               <div>
-                <span className="inline-flex items-center px-3 py-1 rounded-full glass-pill-2 text-[11px] font-bold text-sky-200 uppercase tracking-wider mb-2">
+                <span className="inline-flex items-center px-3 py-1 rounded-full glass-pill-2 text-[11px] font-bold text-teal-100 uppercase tracking-wider mb-2">
                   Tựa Game Đề Xuất
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold text-white font-gaming tracking-tight">
                   CÁC TỰA GAME TƯƠNG TỰ
                 </h3>
                 <p className="text-xs text-slate-300 mt-1 flex items-center gap-1.5">
-                  <span className="text-cyan-300 font-medium">
+                  <span className="text-teal-300 font-medium">
                     ← Vuốt ngang hoặc bấm phím mũi tên để chọn game →
                   </span>
                 </p>
@@ -421,7 +421,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
                 </button>
                 <Link
                   href="/#catalog"
-                  className="ml-2 px-3.5 py-2 rounded-xl glass-pill-2 text-xs font-bold text-cyan-200 hover:text-white transition-colors"
+                  className="ml-2 px-3.5 py-2 rounded-xl glass-pill-2 text-xs font-bold text-teal-200 hover:text-white transition-colors"
                 >
                   Xem Tất Cả →
                 </Link>
@@ -458,18 +458,18 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
                         )}
                       </div>
                     </div>
-                    <div className="flex items-center justify-between text-xs text-sky-200 mb-1">
+                    <div className="flex items-center justify-between text-xs text-teal-200 mb-1">
                       <span>{rg.category}</span>
-                      <span className="font-mono text-cyan-200/90">
+                      <span className="font-mono text-sky-200/90">
                         {rg.version}
                       </span>
                     </div>
-                    <h4 className="font-bold text-white group-hover:text-cyan-200 transition-colors truncate">
+                    <h4 className="font-bold text-white group-hover:text-teal-200 transition-colors truncate">
                       {rg.title}
                     </h4>
                   </div>
 
-                  <div className="mt-3 pt-2.5 border-t border-white/[0.1] flex items-center justify-between text-[11px] text-cyan-300 font-semibold group-hover:text-cyan-200">
+                  <div className="mt-3 pt-2.5 border-t border-white/[0.1] flex items-center justify-between text-[11px] text-teal-300 font-semibold group-hover:text-teal-200">
                     <span>Xem Chi Tiết</span>
                     <span className="group-hover:translate-x-1 transition-transform">
                       →
@@ -479,13 +479,13 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
               ))}
             </div>
 
-            {/* Frosted Glass Carousel Progress Indicator */}
+            {/* Liquid Glass Carousel Progress Indicator */}
             <div className="mt-2 flex justify-center" aria-hidden="true">
-              <div className="w-24 h-1 rounded-full bg-white/[0.08] overflow-hidden">
+              <div className="w-24 h-1 rounded-full bg-white/[0.1] overflow-hidden">
                 <div
                   ref={carouselThumbRef}
                   style={{ opacity: 0, transform: "translate3d(0%, 0, 0)" }}
-                  className="w-1/3 h-full rounded-full bg-gradient-to-r from-sky-300 to-cyan-300 shadow-[0_0_8px_rgba(56,189,248,0.65)] transition-opacity duration-200 will-change-transform"
+                  className="w-1/3 h-full rounded-full bg-gradient-to-r from-teal-300 to-sky-300 shadow-[0_0_10px_rgba(45,212,191,0.75)] transition-opacity duration-200 will-change-transform"
                 />
               </div>
             </div>
@@ -513,7 +513,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
           onClick={() => setContactOpen(true)}
           className="py-3 px-4 rounded-xl font-bold text-xs text-slate-100 glass-btn-secondary active:scale-95 flex items-center justify-center gap-1.5 shrink-0"
         >
-          <MessageCircle className="w-4 h-4 text-cyan-300" />
+          <MessageCircle className="w-4 h-4 text-teal-300" />
           <span>Tư Vấn</span>
         </button>
       </div>

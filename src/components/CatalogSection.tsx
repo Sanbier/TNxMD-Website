@@ -26,28 +26,28 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({ games }) => {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 sm:mb-8">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill-2 text-[11px] font-bold uppercase tracking-wider text-sky-200 mb-2.5">
-              <Gamepad className="w-3.5 h-3.5 text-cyan-300" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-pill-2 text-[11px] font-bold uppercase tracking-wider text-teal-100 mb-2.5">
+              <Gamepad className="w-3.5 h-3.5 text-teal-300" />
               <span>Thư Viện Game</span>
             </div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-sky-100 to-cyan-200 font-gaming tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-teal-100 to-sky-200 font-gaming tracking-tight">
               DANH SÁCH NHỮNG GAME MOD
             </h2>
           </div>
 
           <div className="flex items-center gap-2 self-start md:self-auto text-xs font-mono text-slate-300 px-3.5 py-2 rounded-full glass-pill-2">
             <span>Hiển thị:</span>
-            <span className="text-cyan-300 font-bold">{filteredGames.length}</span>
+            <span className="text-teal-300 font-bold">{filteredGames.length}</span>
             <span>trên</span>
             <span className="text-white font-bold">{games.length} Tựa Game</span>
           </div>
         </div>
 
-        {/* Frosted Crystal Search Bar (Supports Accented & Unaccented Vietnamese, Locked 16px on Mobile) */}
+        {/* Liquid Crystal Search Bar (Supports Accented & Unaccented Vietnamese, Locked 16px on Mobile) */}
         <div className="mb-7 sm:mb-8">
           <div className="relative">
-            <span className="absolute left-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-xl bg-white/[0.07] border border-white/15 flex items-center justify-center pointer-events-none">
-              <Search className="w-4 h-4 text-cyan-300" />
+            <span className="absolute left-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-xl bg-gradient-to-b from-white/[0.14] to-white/[0.04] border border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] flex items-center justify-center pointer-events-none">
+              <Search className="w-4 h-4 text-teal-300" />
             </span>
             <input
               id="game-search-input"
@@ -82,7 +82,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({ games }) => {
           </div>
         ) : (
           <div className="text-center py-16 px-4 rounded-3xl glass-panel-2">
-            <div className="w-12 h-12 rounded-2xl glass-pill-2 flex items-center justify-center mx-auto mb-3 text-cyan-300">
+            <div className="w-12 h-12 rounded-2xl glass-pill-2 flex items-center justify-center mx-auto mb-3 text-teal-300">
               <Search className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-bold text-white">

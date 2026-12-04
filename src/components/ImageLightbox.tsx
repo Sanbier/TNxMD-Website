@@ -257,7 +257,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
               {title}
             </span>
           )}
-          <span className="text-xs font-mono text-cyan-200 font-semibold">
+          <span className="text-xs font-mono text-teal-200 font-semibold">
             {safeIndex + 1} / {images.length}
           </span>
         </div>
@@ -330,7 +330,7 @@ export const ImageLightbox: React.FC<ImageLightboxProps> = ({
                   onClick={() => setCurrentIndex(idx)}
                   className={`h-1.5 rounded-full transition-all duration-300 ${
                     idx === safeIndex
-                      ? "w-5 bg-gradient-to-r from-sky-300 to-cyan-300 shadow-[0_0_8px_rgba(56,189,248,0.8)]"
+                      ? "w-5 bg-gradient-to-r from-teal-300 to-sky-300 shadow-[0_0_10px_rgba(45,212,191,0.85)]"
                       : "w-1.5 bg-white/30 hover:bg-white/60"
                   }`}
                 />

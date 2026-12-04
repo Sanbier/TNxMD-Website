@@ -5,7 +5,7 @@ import { ScrollToTopButton } from "./ScrollToTopButton";
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="relative mt-8 bg-white/[0.025] backdrop-blur-2xl border-t border-white/[0.12] shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] pt-10 pb-8 overflow-hidden">
+    <footer className="relative mt-8 bg-gradient-to-b from-white/[0.065] via-[#07111e]/60 to-[#04070c]/85 backdrop-blur-2xl border-t border-white/[0.16] shadow-[inset_0_1.5px_0_rgba(255,255,255,0.34)] pt-10 pb-8 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-white/[0.08]">
           {/* Brand & Domain (Matching Header Lockup) */}

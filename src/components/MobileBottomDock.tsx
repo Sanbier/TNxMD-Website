@@ -223,14 +223,14 @@ export const MobileBottomDock: React.FC = () => {
         ref={gridRef}
         className="relative grid grid-cols-4 items-center text-[11px] font-bold text-slate-200 select-none"
       >
-        {/* Liquid Glass Sliding Capsule Pill (Interactive Scrubbing + 120Hz Spring Snap) */}
+        {/* Liquid Glass Sliding Capsule Pill (iOS 26 Refractive Lens + 120Hz Spring Snap) */}
         <div
           ref={pillRef}
           aria-hidden="true"
-          className={`absolute top-0.5 bottom-0.5 left-0 w-1/4 rounded-xl bg-gradient-to-r from-sky-400/28 via-indigo-400/22 to-cyan-400/28 border pointer-events-none will-change-transform ${
+          className={`absolute top-0.5 bottom-0.5 left-0 w-1/4 rounded-xl bg-gradient-to-b from-white/[0.24] via-teal-300/[0.2] to-sky-300/[0.16] border pointer-events-none will-change-transform ${
             scrubIndex !== null
-              ? "border-cyan-200/55 shadow-[0_6px_22px_rgba(0,240,255,0.34),inset_0_1px_0_rgba(255,255,255,0.55)]"
-              : "border-white/30 shadow-[0_4px_16px_rgba(0,240,255,0.22),inset_0_1px_0_rgba(255,255,255,0.42)]"
+              ? "border-teal-200/65 shadow-[0_6px_24px_rgba(45,212,191,0.38),inset_0_1.5px_0_rgba(255,255,255,0.72)]"
+              : "border-white/35 shadow-[0_4px_18px_rgba(45,212,191,0.24),inset_0_1.5px_0_rgba(255,255,255,0.58)]"
           }`}
           style={{
             transform: `translate3d(${displayTab * 100}%, 0, 0) scale(${
@@ -257,8 +257,8 @@ export const MobileBottomDock: React.FC = () => {
           <Gamepad2
             className={`w-5 h-5 mb-0.5 transition-transform duration-200 ${
               displayTab === 0
-                ? "text-cyan-300 scale-110"
-                : "text-sky-300/80 scale-100"
+                ? "text-teal-200 scale-110"
+                : "text-teal-300/80 scale-100"
             }`}
           />
           <span>Kho Game</span>
@@ -274,8 +274,8 @@ export const MobileBottomDock: React.FC = () => {
           <Search
             className={`w-5 h-5 mb-0.5 transition-transform duration-200 ${
               displayTab === 1
-                ? "text-cyan-200 scale-110"
-                : "text-cyan-300/80 scale-100"
+                ? "text-sky-200 scale-110"
+                : "text-sky-300/80 scale-100"
             }`}
           />
           <span>Tìm Kiếm</span>
@@ -310,11 +310,11 @@ export const MobileBottomDock: React.FC = () => {
           className={`relative z-10 flex flex-col items-center justify-center py-1.5 px-1 rounded-xl active:scale-90 transition-all ${
             displayTab === 3
               ? "text-white"
-              : "text-slate-300/85 hover:text-cyan-200"
+              : "text-slate-300/85 hover:text-teal-200"
           }`}
         >
           <div
-            className={`w-5 h-5 mb-0.5 flex items-center justify-center text-cyan-300 transition-transform duration-200 ${
+            className={`w-5 h-5 mb-0.5 flex items-center justify-center text-teal-300 transition-transform duration-200 ${
               displayTab === 3 ? "scale-110" : "scale-100"
             }`}
           >

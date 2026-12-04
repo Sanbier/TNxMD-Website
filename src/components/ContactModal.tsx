@@ -252,7 +252,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
           }
           if (handlePillRef.current) {
             handlePillRef.current.style.transform = "scaleX(1.32)";
-            handlePillRef.current.style.backgroundColor = "rgba(103, 232, 249, 0.72)";
+            handlePillRef.current.style.backgroundColor = "rgba(94, 234, 212, 0.78)";
           }
         } else {
           recordTouchSample(touch.clientY, now);
@@ -372,10 +372,10 @@ export const ContactModal: React.FC<ContactModalProps> = ({
       url: merged.telegram,
       icon: TelegramIcon,
       hoverClass:
-        "hover:border-cyan-300/60 hover:bg-cyan-400/[0.12] hover:shadow-[0_8px_24px_rgba(0,240,255,0.2)]",
+        "hover:border-teal-300/60 hover:bg-teal-400/[0.12] hover:shadow-[0_8px_24px_rgba(45,212,191,0.22)]",
       btnClass:
-        "bg-cyan-400/[0.18] border border-cyan-300/40 text-cyan-200 group-hover:bg-cyan-400 group-hover:text-slate-950",
-      iconTone: "text-cyan-300",
+        "bg-teal-400/[0.18] border border-teal-300/45 text-teal-100 group-hover:bg-teal-400 group-hover:text-slate-950",
+      iconTone: "text-teal-300",
     },
     {
       name: "Zalo Nhóm",
@@ -383,9 +383,9 @@ export const ContactModal: React.FC<ContactModalProps> = ({
       url: merged.zalo,
       icon: ZaloIcon,
       hoverClass:
-        "hover:border-sky-300/60 hover:bg-sky-400/[0.12] hover:shadow-[0_8px_24px_rgba(56,189,248,0.2)]",
+        "hover:border-sky-300/60 hover:bg-sky-400/[0.12] hover:shadow-[0_8px_24px_rgba(56,189,248,0.22)]",
       btnClass:
-        "bg-sky-400/[0.18] border border-sky-300/40 text-sky-200 group-hover:bg-sky-500 group-hover:text-white",
+        "bg-sky-400/[0.18] border border-sky-300/45 text-sky-100 group-hover:bg-sky-400 group-hover:text-slate-950",
       iconTone: "text-sky-300",
     },
     {
@@ -394,10 +394,10 @@ export const ContactModal: React.FC<ContactModalProps> = ({
       url: merged.managerTelegram,
       icon: TelegramIcon,
       hoverClass:
-        "hover:border-fuchsia-300/60 hover:bg-fuchsia-400/[0.12] hover:shadow-[0_8px_24px_rgba(217,70,239,0.2)]",
+        "hover:border-indigo-300/60 hover:bg-indigo-400/[0.12] hover:shadow-[0_8px_24px_rgba(129,140,248,0.22)]",
       btnClass:
-        "bg-fuchsia-400/[0.18] border border-fuchsia-300/40 text-fuchsia-200 group-hover:bg-fuchsia-500 group-hover:text-white",
-      iconTone: "text-fuchsia-300",
+        "bg-indigo-400/[0.18] border border-indigo-300/45 text-indigo-100 group-hover:bg-indigo-400 group-hover:text-slate-950",
+      iconTone: "text-indigo-300",
     },
   ];
 
@@ -439,7 +439,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
         {/* Specular Top Edge Highlight */}
         <div
           aria-hidden="true"
-          className="absolute top-0 left-[12%] right-[12%] h-[1px] bg-gradient-to-r from-transparent via-cyan-200/60 to-transparent pointer-events-none"
+          className="absolute top-0 left-[10%] right-[10%] h-[1.5px] bg-gradient-to-r from-transparent via-teal-200/75 to-transparent pointer-events-none"
         />
 
         {/* Morphing iOS Glass Drag Handle Pill */}
@@ -460,15 +460,15 @@ export const ContactModal: React.FC<ContactModalProps> = ({
         </button>
 
         <div className="mb-5 sm:mb-6 pr-8 sm:pr-0">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.07] border border-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.24)] text-cyan-200 text-xs font-semibold uppercase tracking-wider mb-2.5">
-            <ShieldCheck className="w-3.5 h-3.5 text-cyan-300" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/[0.1] border border-white/20 shadow-[inset_0_1px_0_rgba(255,255,255,0.34)] text-teal-100 text-xs font-semibold uppercase tracking-wider mb-2.5">
+            <ShieldCheck className="w-3.5 h-3.5 text-teal-300" />
             Kênh Đã Xác Minh: tnxmd.io.vn
           </div>
           <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
             {title}
           </h3>
           {gameTitle && (
-            <p className="text-sm text-cyan-200 font-medium mt-1">
+            <p className="text-sm text-teal-200 font-medium mt-1">
               Liên hệ về tựa game:{" "}
               <span className="text-white font-semibold">{gameTitle}</span>
             </p>
