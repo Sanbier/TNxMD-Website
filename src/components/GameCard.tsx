@@ -75,12 +75,12 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
           )}
 
           {/* Bottom High-Contrast Rating & Version Micro-Pills (Flattened = 0 nested backdrop-filter) */}
-          <div className="absolute bottom-1.5 left-1.5 right-1.5 flex items-center justify-between text-[10px] gap-1">
-            <span className="flex items-center gap-0.5 bg-slate-950/80 border border-white/20 px-1.5 py-0.5 rounded-md text-amber-300 font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
-              <Star className="w-2.5 h-2.5 fill-amber-300" />
+          <div className="absolute bottom-1 sm:bottom-1.5 left-1 sm:left-1.5 right-1 sm:right-1.5 flex items-center justify-between text-[9px] sm:text-[10px] gap-1">
+            <span className="shrink-0 flex items-center gap-0.5 bg-slate-950/85 border border-white/20 px-1 sm:px-1.5 py-0.5 rounded-md text-amber-300 font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
+              <Star className="w-2.5 h-2.5 fill-amber-300 shrink-0" />
               <span>{game.rating.toFixed(1)}</span>
             </span>
-            <span className="font-mono text-cyan-200 bg-slate-950/80 border border-white/20 px-1.5 py-0.5 rounded-md font-semibold truncate shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
+            <span className="min-w-0 font-mono text-cyan-200 bg-slate-950/85 border border-white/20 px-1 sm:px-1.5 py-0.5 rounded-md font-semibold truncate shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
               {game.version}
             </span>
           </div>

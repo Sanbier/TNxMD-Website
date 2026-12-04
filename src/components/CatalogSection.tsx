@@ -57,7 +57,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({ games }) => {
               spellCheck={false}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Tìm theo tên game (có dấu hoặc không dấu)..."
+              placeholder="Tìm game (có dấu / không dấu)..."
               className="w-full pl-14 pr-11 py-3.5 sm:py-4 rounded-2xl glass-input-2 text-white placeholder-slate-400 text-base sm:text-sm focus:outline-none"
             />
             {searchQuery && (

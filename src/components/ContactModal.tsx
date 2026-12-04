@@ -390,7 +390,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
     },
     {
       name: "Liên Hệ Quản Gia",
-      tag: "@BeoHuangB • Hỗ trợ trực tiếp",
+      tag: "@BeoHuangB • Hỗ trợ 24/7",
       url: merged.managerTelegram,
       icon: TelegramIcon,
       hoverClass:

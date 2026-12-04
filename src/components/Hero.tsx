@@ -202,7 +202,9 @@ export const Hero: React.FC<HeroProps> = ({ items }) => {
                   tabIndex={0}
                   aria-expanded={isActive}
                   aria-label={`${item.displayTitle} - ${
-                    isActive ? "Nhấn để xem chi tiết" : "Nhấn để mở rộng"
+                    isActive
+                      ? "Nhấn để xem chi tiết"
+                      : "Mở rộng hoặc xem chi tiết"
                   }`}
                   onMouseEnter={() => handleMouseEnterCard(idx)}
                   onClick={() => handleClickCard(idx, item.slug)}

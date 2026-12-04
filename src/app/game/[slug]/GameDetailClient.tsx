@@ -139,7 +139,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
   };
 
   return (
-    <div className="min-h-screen text-slate-100 pb-6 sm:pb-12">
+    <main className="min-h-screen text-slate-100 pb-6 sm:pb-12">
       {/* 1. Large Immersive Banner with Frosted Glass Overlay */}
       <div className="relative w-full h-72 sm:h-96 md:h-[460px] overflow-hidden bg-slate-950">
         <Image
@@ -182,21 +182,21 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
             {game.title}
           </h1>
 
-          <div className="inline-flex items-center gap-3 mt-3 px-3.5 py-2 rounded-2xl glass-pill-2 text-xs sm:text-sm text-slate-200 flex-wrap">
+          <div className="inline-flex items-center gap-x-2.5 sm:gap-x-3 gap-y-1.5 mt-3 px-3.5 py-2 rounded-2xl glass-pill-2 text-xs sm:text-sm text-slate-200 flex-wrap">
             <span className="text-sky-200 font-semibold">{game.genre}</span>
-            <span className="text-white/30">•</span>
+            <span aria-hidden="true" className="hidden sm:inline text-white/30">•</span>
             <span className="text-slate-200 font-medium flex items-center gap-1.5">
               <span>Version:</span>
               <span className="font-mono text-cyan-200 font-bold bg-cyan-400/15 px-2 py-0.5 rounded-md border border-cyan-300/35">
                 {game.version}
               </span>
             </span>
-            <span className="text-white/30">•</span>
+            <span aria-hidden="true" className="hidden sm:inline text-white/30">•</span>
             <span className="text-slate-300">
               Nhà phát triển:{" "}
               <strong className="text-white">{game.developer}</strong>
             </span>
-            <span className="text-white/30">•</span>
+            <span aria-hidden="true" className="hidden sm:inline text-white/30">•</span>
             <div className="flex items-center gap-1 text-amber-300 font-bold">
               <Star className="w-4 h-4 fill-amber-300" />
               <span>{game.rating.toFixed(1)} / 5.0</span>
@@ -241,15 +241,16 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
               }}
               className="relative w-full h-80 sm:h-96 md:h-[460px] rounded-2xl overflow-hidden bg-slate-950/65 ring-1 ring-white/15 mb-3.5 cursor-pointer group/img shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]"
             >
-              {/* Lightweight 256px WebP Thumbnail (~14 KiB) for Ambient Blur Fill */}
-              <Image
-                src={getAppleThumbnailUrl(currentSelectedImage, 256)}
-                alt=""
-                fill
-                unoptimized
-                aria-hidden="true"
-                className="object-cover object-center blur-2xl opacity-40 scale-110 pointer-events-none"
-              />
+              {/* Lightweight 256px WebP Thumbnail (~14 KiB) CSS Ambient Blur Fill (no empty aria-hidden img) */}
+              {currentSelectedImage && (
+                <div
+                  aria-hidden="true"
+                  style={{
+                    backgroundImage: `url("${getAppleThumbnailUrl(currentSelectedImage, 256)}")`,
+                  }}
+                  className="absolute inset-0 bg-cover bg-center blur-2xl opacity-40 scale-110 pointer-events-none"
+                />
+              )}
               <Image
                 loader={appleCdnLoader}
                 src={currentSelectedImage}
@@ -295,7 +296,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
             </div>
 
             {game.gallery && game.gallery.length > 0 && (
-              <div className="flex items-center gap-2.5 overflow-x-auto pb-1">
+              <div className="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-1">
                 {game.gallery.map((img, idx) => (
                   <button
                     key={idx}
@@ -337,7 +338,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
                     Các Chức Năng Đặc Biệt
                   </h2>
                 </div>
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full glass-pill-2 text-cyan-200">
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full glass-pill-2 text-cyan-200 whitespace-nowrap shrink-0">
                   {game.features.length} Chức Năng
                 </span>
               </div>
@@ -429,7 +430,7 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
 
             <div
               ref={carouselRef}
-              className="flex items-stretch gap-4 sm:gap-5 overflow-x-auto pb-4 pt-1 snap-x snap-mandatory scroll-smooth -mx-4 px-4 sm:mx-0 sm:px-0"
+              className="flex items-stretch gap-4 sm:gap-5 overflow-x-auto no-scrollbar pb-3 pt-1 snap-x snap-mandatory scroll-smooth -mx-4 px-4 sm:mx-0 sm:px-0"
             >
               {relatedGames.map((rg) => (
                 <Link
@@ -531,6 +532,6 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
         gameTitle={game.title}
         channels={game.contactChannels}
       />
-    </div>
+    </main>
   );
 };
