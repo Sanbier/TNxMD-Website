@@ -47,24 +47,24 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({
       url: merged.telegram,
       icon: TelegramIcon,
       hoverStyle:
-        "hover:border-teal-300/60 hover:bg-teal-400/15 hover:text-teal-200 hover:shadow-[0_4px_18px_rgba(45,212,191,0.3)]",
-      iconColor: "text-teal-300",
+        "hover:border-blue-400/50 hover:bg-blue-500/15 hover:text-blue-200 hover:shadow-[0_4px_18px_rgba(59,130,246,0.26)]",
+      iconColor: "text-blue-400",
     },
     {
       name: "Zalo",
       url: merged.zalo,
       icon: ZaloIcon,
       hoverStyle:
-        "hover:border-sky-300/60 hover:bg-sky-400/15 hover:text-sky-200 hover:shadow-[0_4px_18px_rgba(56,189,248,0.3)]",
-      iconColor: "text-sky-300",
+        "hover:border-sky-400/50 hover:bg-sky-500/15 hover:text-sky-200 hover:shadow-[0_4px_18px_rgba(56,189,248,0.24)]",
+      iconColor: "text-sky-400",
     },
     {
       name: "Quản Gia",
       url: merged.managerTelegram,
       icon: TelegramIcon,
       hoverStyle:
-        "hover:border-indigo-300/60 hover:bg-indigo-400/15 hover:text-indigo-200 hover:shadow-[0_4px_18px_rgba(129,140,248,0.3)]",
-      iconColor: "text-indigo-300",
+        "hover:border-slate-300/45 hover:bg-white/10 hover:text-white hover:shadow-[0_4px_18px_rgba(148,163,184,0.2)]",
+      iconColor: "text-slate-300",
     },
   ];
 
@@ -80,7 +80,7 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({
             target="_blank"
             rel="noopener noreferrer"
             title={`Kết nối ${item.name}`}
-            className={`flex items-center gap-2 rounded-xl bg-gradient-to-b from-white/[0.12] to-white/[0.04] border border-white/20 shadow-[inset_0_1px_0_rgba(255,255,255,0.36)] text-slate-100 transition-all duration-200 active:scale-95 ${item.hoverStyle} ${sizeMap[size]}`}
+            className={`flex items-center gap-2 rounded-xl bg-gradient-to-b from-white/[0.08] to-[#0a0e18]/75 border border-white/[0.13] shadow-[inset_0_1px_0_rgba(255,255,255,0.22)] text-slate-200 transition-all duration-200 active:scale-95 ${item.hoverStyle} ${sizeMap[size]}`}
           >
             <Icon className={`${iconSizeMap[size]} ${item.iconColor}`} />
             {showLabel && <span className="font-semibold tracking-wide">{item.name}</span>}

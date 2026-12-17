@@ -223,14 +223,14 @@ export const MobileBottomDock: React.FC = () => {
         ref={gridRef}
         className="relative grid grid-cols-4 items-center text-[11px] font-bold text-slate-200 select-none"
       >
-        {/* Liquid Glass Sliding Capsule Pill (iOS 26 Refractive Lens + 120Hz Spring Snap) */}
+        {/* Smoked Liquid Glass Sliding Capsule Pill (120Hz Spring Snap) */}
         <div
           ref={pillRef}
           aria-hidden="true"
-          className={`absolute top-0.5 bottom-0.5 left-0 w-1/4 rounded-xl bg-gradient-to-b from-white/[0.24] via-teal-300/[0.2] to-sky-300/[0.16] border pointer-events-none will-change-transform ${
+          className={`absolute top-0.5 bottom-0.5 left-0 w-1/4 rounded-xl bg-gradient-to-b from-white/[0.16] via-blue-500/[0.2] to-slate-900/[0.5] border pointer-events-none will-change-transform ${
             scrubIndex !== null
-              ? "border-teal-200/65 shadow-[0_6px_24px_rgba(45,212,191,0.38),inset_0_1.5px_0_rgba(255,255,255,0.72)]"
-              : "border-white/35 shadow-[0_4px_18px_rgba(45,212,191,0.24),inset_0_1.5px_0_rgba(255,255,255,0.58)]"
+              ? "border-blue-300/55 shadow-[0_6px_24px_rgba(59,130,246,0.38),inset_0_1px_0_rgba(255,255,255,0.52)]"
+              : "border-white/25 shadow-[0_4px_18px_rgba(37,99,235,0.24),inset_0_1px_0_rgba(255,255,255,0.38)]"
           }`}
           style={{
             transform: `translate3d(${displayTab * 100}%, 0, 0) scale(${
@@ -251,14 +251,14 @@ export const MobileBottomDock: React.FC = () => {
             setActiveTab(0);
           }}
           className={`relative z-10 flex flex-col items-center justify-center py-1.5 px-1 rounded-xl active:scale-90 transition-all ${
-            displayTab === 0 ? "text-white" : "text-slate-300/80 hover:text-white"
+            displayTab === 0 ? "text-white" : "text-slate-400 hover:text-white"
           }`}
         >
           <Gamepad2
             className={`w-5 h-5 mb-0.5 transition-transform duration-200 ${
               displayTab === 0
-                ? "text-teal-200 scale-110"
-                : "text-teal-300/80 scale-100"
+                ? "text-blue-400 scale-110"
+                : "text-slate-400 scale-100"
             }`}
           />
           <span>Kho Game</span>
@@ -268,14 +268,14 @@ export const MobileBottomDock: React.FC = () => {
           onClick={handleSearchClick}
           type="button"
           className={`relative z-10 flex flex-col items-center justify-center py-1.5 px-1 rounded-xl active:scale-90 transition-all ${
-            displayTab === 1 ? "text-white" : "text-slate-300/80 hover:text-white"
+            displayTab === 1 ? "text-white" : "text-slate-400 hover:text-white"
           }`}
         >
           <Search
             className={`w-5 h-5 mb-0.5 transition-transform duration-200 ${
               displayTab === 1
-                ? "text-sky-200 scale-110"
-                : "text-sky-300/80 scale-100"
+                ? "text-blue-300 scale-110"
+                : "text-slate-400 scale-100"
             }`}
           />
           <span>Tìm Kiếm</span>
@@ -289,11 +289,11 @@ export const MobileBottomDock: React.FC = () => {
           className={`relative z-10 flex flex-col items-center justify-center py-1.5 px-1 rounded-xl active:scale-90 transition-all ${
             displayTab === 2
               ? "text-white"
-              : "text-slate-300/85 hover:text-sky-200"
+              : "text-slate-400 hover:text-sky-200"
           }`}
         >
           <div
-            className={`w-5 h-5 mb-0.5 flex items-center justify-center text-sky-300 transition-transform duration-200 ${
+            className={`w-5 h-5 mb-0.5 flex items-center justify-center text-sky-400 transition-transform duration-200 ${
               displayTab === 2 ? "scale-110" : "scale-100"
             }`}
           >
@@ -310,11 +310,11 @@ export const MobileBottomDock: React.FC = () => {
           className={`relative z-10 flex flex-col items-center justify-center py-1.5 px-1 rounded-xl active:scale-90 transition-all ${
             displayTab === 3
               ? "text-white"
-              : "text-slate-300/85 hover:text-teal-200"
+              : "text-slate-400 hover:text-blue-200"
           }`}
         >
           <div
-            className={`w-5 h-5 mb-0.5 flex items-center justify-center text-teal-300 transition-transform duration-200 ${
+            className={`w-5 h-5 mb-0.5 flex items-center justify-center text-blue-400 transition-transform duration-200 ${
               displayTab === 3 ? "scale-110" : "scale-100"
             }`}
           >

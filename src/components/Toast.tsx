@@ -88,11 +88,11 @@ export const ToastProvider: React.FC<{ children: React.ReactNode }> = ({
                 className="w-full p-3.5 rounded-2xl glass-dock-2 flex items-center justify-between gap-3 animate-toast-in"
               >
                 <div className="flex items-center gap-2.5 min-w-0">
-                  <div className="w-8 h-8 rounded-xl bg-teal-400/15 border border-teal-300/40 shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] flex items-center justify-center shrink-0 text-teal-300">
+                  <div className="w-8 h-8 rounded-xl bg-blue-500/15 border border-blue-400/35 shadow-[inset_0_1px_0_rgba(255,255,255,0.28)] flex items-center justify-center shrink-0 text-blue-400">
                     {toast.type === "success" ? (
-                      <CheckCircle2 className="w-4 h-4 text-emerald-300" />
+                      <CheckCircle2 className="w-4 h-4 text-emerald-400" />
                     ) : (
-                      <Info className="w-4 h-4 text-teal-300" />
+                      <Info className="w-4 h-4 text-blue-400" />
                     )}
                   </div>
                   <div className="min-w-0">

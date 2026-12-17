@@ -9,8 +9,8 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#04070c",
-        foreground: "#f4f9fb",
+        background: "#030407",
+        foreground: "#eef2f6",
       },
       fontFamily: {
         brand: [

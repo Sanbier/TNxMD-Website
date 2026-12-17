@@ -206,20 +206,20 @@ export const Header: React.FC = () => {
             <BrandLockup priority interactive />
           </Link>
 
-          {/* Desktop Liquid Glass Capsule Nav */}
-          <nav className="hidden md:flex items-center gap-1 px-2 py-1.5 rounded-full glass-pill-2 text-xs lg:text-[13px] font-semibold text-slate-200">
+          {/* Desktop Smoked Glass Capsule Nav */}
+          <nav className="hidden md:flex items-center gap-1 px-2 py-1.5 rounded-full glass-pill-2 text-xs lg:text-[13px] font-semibold text-slate-300">
             <Link
               href="/"
-              className="px-3.5 py-1.5 rounded-full hover:bg-white/[0.14] hover:text-teal-200 transition-all flex items-center gap-1.5"
+              className="px-3.5 py-1.5 rounded-full hover:bg-white/[0.1] hover:text-white transition-all flex items-center gap-1.5"
             >
-              <Compass className="w-3.5 h-3.5 text-teal-300" />
+              <Compass className="w-3.5 h-3.5 text-blue-400" />
               <span>Kho Game</span>
             </Link>
             <Link
               href="/#catalog"
-              className="px-3.5 py-1.5 rounded-full hover:bg-white/[0.14] hover:text-teal-200 transition-all flex items-center gap-1.5"
+              className="px-3.5 py-1.5 rounded-full hover:bg-white/[0.1] hover:text-white transition-all flex items-center gap-1.5"
             >
-              <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+              <Sparkles className="w-3.5 h-3.5 text-slate-300" />
               <span>Game Nổi Bật</span>
             </Link>
             <a
@@ -228,9 +228,9 @@ export const Header: React.FC = () => {
                 e.preventDefault();
                 setContactModalOpen(true);
               }}
-              className="px-3.5 py-1.5 rounded-full hover:bg-white/[0.14] hover:text-teal-200 transition-all flex items-center gap-1.5"
+              className="px-3.5 py-1.5 rounded-full hover:bg-white/[0.1] hover:text-white transition-all flex items-center gap-1.5"
             >
-              <Headset className="w-3.5 h-3.5 text-sky-300" />
+              <Headset className="w-3.5 h-3.5 text-blue-300" />
               <span>Hỗ Trợ Trực Tiếp</span>
             </a>
           </nav>
@@ -243,7 +243,7 @@ export const Header: React.FC = () => {
               className="relative group px-4 sm:px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white glass-btn-primary hover:scale-[1.02] active:scale-[0.98]"
             >
               <div className="flex items-center gap-2 relative z-10">
-                <MessageSquare className="w-4 h-4 text-teal-50" />
+                <MessageSquare className="w-4 h-4 text-blue-100" />
                 <span>Kênh Liên Hệ</span>
               </div>
             </button>
@@ -254,7 +254,7 @@ export const Header: React.FC = () => {
             <button
               type="button"
               onClick={() => setContactModalOpen(true)}
-              className="p-2 rounded-xl glass-btn-secondary text-teal-300 active:scale-95 transition-transform"
+              className="p-2 rounded-xl glass-btn-secondary text-blue-300 active:scale-95 transition-transform"
               aria-label="Kênh liên hệ"
             >
               <MessageSquare className="w-5 h-5" />
@@ -283,32 +283,32 @@ export const Header: React.FC = () => {
           <div
             ref={progressBarRef}
             style={{ transform: "scaleX(0)", opacity: 0 }}
-            className="h-full w-full origin-left bg-gradient-to-r from-teal-300 via-sky-300 to-indigo-300 shadow-[0_0_12px_rgba(45,212,191,0.85)] transition-opacity duration-200 will-change-transform"
+            className="h-full w-full origin-left bg-gradient-to-r from-slate-300 via-blue-400 to-indigo-400 shadow-[0_0_10px_rgba(59,130,246,0.75)] transition-opacity duration-200 will-change-transform"
           />
         </div>
 
-        {/* Mobile Liquid Glass Spring Dropdown Drawer (Swipe Up to Close) */}
+        {/* Mobile Smoked Liquid Glass Spring Dropdown Drawer (Swipe Up to Close) */}
         {mobileMenuOpen && (
           <div
             ref={drawerRef}
-            className="sm:hidden border-t border-white/[0.18] bg-[#07111d]/92 backdrop-blur-2xl px-4 pt-4 pb-5 space-y-4 shadow-[0_24px_48px_rgba(0,0,0,0.76)] animate-glass-drawer will-change-transform"
+            className="sm:hidden border-t border-white/[0.12] bg-[#06080f]/95 backdrop-blur-2xl px-4 pt-4 pb-5 space-y-4 shadow-[0_24px_52px_rgba(0,0,0,0.88)] animate-glass-drawer will-change-transform"
           >
             <nav className="flex flex-col space-y-2">
               <Link
                 href="/"
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between p-3 rounded-xl bg-white/[0.075] border border-white/18 shadow-[inset_0_1px_0_rgba(255,255,255,0.28)] text-slate-100 font-semibold text-sm active:scale-[0.98] transition-all hover:bg-white/[0.12]"
+                className="flex items-center justify-between p-3 rounded-xl bg-white/[0.05] border border-white/[0.12] shadow-[inset_0_1px_0_rgba(255,255,255,0.18)] text-slate-100 font-semibold text-sm active:scale-[0.98] transition-all hover:bg-white/[0.09]"
               >
                 <span>Kho Game</span>
-                <span className="text-xs text-teal-300 font-mono">Trực tuyến</span>
+                <span className="text-xs text-blue-300 font-mono">Trực tuyến</span>
               </Link>
               <Link
                 href="/#catalog"
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-between p-3 rounded-xl bg-white/[0.075] border border-white/18 shadow-[inset_0_1px_0_rgba(255,255,255,0.28)] text-slate-100 font-semibold text-sm active:scale-[0.98] transition-all hover:bg-white/[0.12]"
+                className="flex items-center justify-between p-3 rounded-xl bg-white/[0.05] border border-white/[0.12] shadow-[inset_0_1px_0_rgba(255,255,255,0.18)] text-slate-100 font-semibold text-sm active:scale-[0.98] transition-all hover:bg-white/[0.09]"
               >
                 <span>Tựa Game Nổi Bật & Hot</span>
-                <span className="text-xs text-amber-300 font-mono">HOT</span>
+                <span className="text-xs text-slate-300 font-mono">HOT</span>
               </Link>
               <button
                 type="button"
@@ -319,10 +319,10 @@ export const Header: React.FC = () => {
                 className="w-full flex items-center justify-between p-3 rounded-xl glass-btn-primary text-white font-semibold text-sm active:scale-[0.98]"
               >
                 <span className="flex items-center gap-2">
-                  <MessageSquare className="w-4 h-4 text-teal-50" />
+                  <MessageSquare className="w-4 h-4 text-blue-100" />
                   Kênh Liên Hệ Trực Tiếp
                 </span>
-                <span className="text-xs text-teal-50 font-semibold">Mở →</span>
+                <span className="text-xs text-blue-100 font-semibold">Mở →</span>
               </button>
             </nav>
 
