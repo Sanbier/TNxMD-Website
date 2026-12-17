@@ -46,7 +46,7 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({ games }) => {
         {/* Liquid Crystal Search Bar (Supports Accented & Unaccented Vietnamese, Locked 16px on Mobile) */}
         <div className="mb-7 sm:mb-8">
           <div className="relative">
-            <span className="absolute left-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-xl bg-gradient-to-b from-white/[0.14] to-white/[0.04] border border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] flex items-center justify-center pointer-events-none">
+            <span className="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-8 h-8 rounded-xl bg-gradient-to-b from-white/[0.14] to-white/[0.04] border border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] flex items-center justify-center pointer-events-none">
               <Search className="w-4 h-4 text-teal-300" />
             </span>
             <input
@@ -57,14 +57,14 @@ export const CatalogSection: React.FC<CatalogSectionProps> = ({ games }) => {
               spellCheck={false}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Tìm game (có dấu / không dấu)..."
+              placeholder="Tìm kiếm tựa game..."
               className="w-full pl-14 pr-11 py-3.5 sm:py-4 rounded-2xl glass-input-2 text-white placeholder-slate-400 text-base sm:text-sm focus:outline-none"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery("")}
-                className="absolute right-3.5 top-1/2 -translate-y-1/2 p-1.5 rounded-xl glass-pill-2 text-slate-300 hover:text-white transition-colors"
+                className="absolute right-3.5 top-1/2 -translate-y-1/2 z-10 p-1.5 rounded-xl glass-pill-2 text-slate-300 hover:text-white transition-colors"
                 aria-label="Xóa tìm kiếm"
               >
                 <X className="w-4 h-4" />

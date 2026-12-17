@@ -173,9 +173,11 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
               <Badge variant="hot">GAME HOT</Badge>
             )}
             <Badge variant="category">{game.category}</Badge>
-            <Badge variant={isMaintenance ? "maintenance" : "status"}>
-              {game.status}
-            </Badge>
+            {(isMaintenance || !(game.isHot && game.status === "HOT")) && (
+              <Badge variant={isMaintenance ? "maintenance" : "status"}>
+                {game.status}
+              </Badge>
+            )}
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold text-white font-gaming tracking-tight drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]">
