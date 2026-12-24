@@ -1,4 +1,4 @@
-name: Trigger Vercel Production Deploy
+name: Sync & Trigger Vercel Production Deploy
 
 on:
   push:
@@ -7,24 +7,43 @@ on:
   workflow_dispatch:
 
 jobs:
-  trigger-deploy:
+  sync-and-deploy:
+    if: github.repository == 'ngoxuanphuc1996-sys/TNxMD-Website'
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Mirror main branch to production source repo
+        env:
+          MIRROR_SSH_KEY: ${{ secrets.MIRROR_SSH_KEY }}
+        run: |
+          if [ -z "$MIRROR_SSH_KEY" ]; then
+            echo "::error::Thiếu Secret MIRROR_SSH_KEY trong Settings -> Secrets and variables -> Actions"
+            exit 1
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "$MIRROR_SSH_KEY" > ~/.ssh/mirror_key
+          chmod 600 ~/.ssh/mirror_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/mirror_key -o IdentitiesOnly=yes" \
+            git push --force git@github.com:Sanbier/TNxMD-Website.git HEAD:refs/heads/main
+
       - name: Trigger Vercel Deploy Hook
         env:
           VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
         run: |
           if [ -z "$VERCEL_DEPLOY_HOOK_URL" ]; then
-            echo "::warning::Chưa cấu hình Secret VERCEL_DEPLOY_HOOK_URL trong GitHub Repository Settings -> Secrets and variables -> Actions."
-            echo "Hãy thêm Secret tên VERCEL_DEPLOY_HOOK_URL với giá trị là link Deploy Hook được cấp."
-            exit 0
-          fi
-          echo "Đang kích hoạt Vercel Deploy Hook lên https://tnxmd.io.vn ..."
-          HTTP_CODE=$(curl -sS -o /tmp/vercel_hook_resp.json -w "%{http_code}" -X POST "$VERCEL_DEPLOY_HOOK_URL")
-          cat /tmp/vercel_hook_resp.json
-          echo ""
-          if [ "$HTTP_CODE" -lt 200 ] || [ "$HTTP_CODE" -ge 300 ]; then
-            echo "::error::Deploy Hook trả về mã lỗi HTTP $HTTP_CODE"
+            echo "::error::Thiếu Secret VERCEL_DEPLOY_HOOK_URL trong Settings -> Secrets and variables -> Actions"
             exit 1
           fi
-          echo "Đã kích hoạt deploy thành công! Chờ 30-60 giây để https://tnxmd.io.vn cập nhật."
+          HTTP_CODE=$(curl -sS -o /tmp/vercel_resp.json -w "%{http_code}" -X POST "$VERCEL_DEPLOY_HOOK_URL")
+          cat /tmp/vercel_resp.json
+          echo ""
+          if [ "$HTTP_CODE" -lt 200 ] || [ "$HTTP_CODE" -ge 300 ]; then
+            echo "::error::Deploy Hook lỗi HTTP $HTTP_CODE"
+            exit 1
+          fi
+          echo "Deploy thành công! Chờ 30-60 giây kiểm tra https://tnxmd.io.vn"
