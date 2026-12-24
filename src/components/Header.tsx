@@ -244,7 +244,7 @@ export const Header: React.FC = () => {
             >
               <div className="flex items-center gap-2 relative z-10">
                 <MessageSquare className="w-4 h-4 text-blue-100" />
-                <span>Kênh Liên Hệ</span>
+                <span>Cổng Liên Hệ</span>
               </div>
             </button>
           </div>
@@ -255,7 +255,7 @@ export const Header: React.FC = () => {
               type="button"
               onClick={() => setContactModalOpen(true)}
               className="p-2 rounded-xl glass-btn-secondary text-blue-300 active:scale-95 transition-transform"
-              aria-label="Kênh liên hệ"
+              aria-label="Cổng liên hệ"
             >
               <MessageSquare className="w-5 h-5" />
             </button>
@@ -320,7 +320,7 @@ export const Header: React.FC = () => {
               >
                 <span className="flex items-center gap-2">
                   <MessageSquare className="w-4 h-4 text-blue-100" />
-                  Kênh Liên Hệ Trực Tiếp
+                  Cổng Liên Hệ Trực Tiếp
                 </span>
                 <span className="text-xs text-blue-100 font-semibold">Mở →</span>
               </button>
