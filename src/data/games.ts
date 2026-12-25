@@ -12,6 +12,81 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "toc-chien",
+    "slug": "toc-chien",
+    "title": "Tốc Chiến",
+    "category": "Di động",
+    "genre": "MOBA 5v5 Liên Minh Huyền Thoại",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "MOBA 5v5 thuần kỹ năng trên di động từ Riot Games; bản tích hợp mở khóa ESP, Map Sáng, Cam Xa, Aim Định Hướng/Đón Đầu, Auto Dùng Chiêu, Auto Né Chiêu, Mod Skin Full Effect và Stream Mode.",
+    "fullDescription": "Tốc Chiến (LMHT: Tốc Chiến) đưa bạn vào đấu trường MOBA 5v5 thuần kỹ năng và chiến thuật của Liên Minh Huyền Thoại trên thiết bị di động, với hàng loạt tướng, trang phục và nhịp độ giao tranh tốc độ cao. Bản tích hợp dành cho iOS bổ sung bộ công cụ hỗ trợ toàn diện: Map Sáng, Cam Xa, Vẽ ESP/Khung, ẩn khi lộ tầm nhìn, Minimap & hiển thị địch rìa màn hình, thông tin rank/tên/bổ trợ/hồi chiêu, Aim Định Hướng & Đón Đầu, Auto Bán Đồ, Mua Đồ Không Cần Biến Về, Auto Dùng Chiêu, Auto Né Chiêu, Auto Trừng Trị, Mod Skin & Runtime Full Effect, Mod Nút Bấm/Hiệu Ứng/Thông Báo Hạ, Stream Mode và Antiban kín.",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/ae/a3/2daea374-791c-2d94-8662-33b0aaf2a944/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/c0/58/e1c058f4-ebe6-ba55-b95d-8ef24439b878/6D_ASO_Screenshots-Hwei-2778-1284_vi_VN.jpg/1920x1920bb.jpg",
+    "gallery": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/c0/58/e1c058f4-ebe6-ba55-b95d-8ef24439b878/6D_ASO_Screenshots-Hwei-2778-1284_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/21/94/352194e6-6350-5b80-7c5b-9a81a52cfe7c/6D_ASO_Screenshots-Rank_Millo-2778-1284_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/ab/1c/bfab1c6d-6e02-0b36-a586-f262416ce746/Copy_of_1._2778-1284-Jinx_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/73/d7/de73d78e-cc16-58e5-ab38-3522049101c5/Copy_of_2._2778-1284-Ashe_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/0c/c6/bb0cc602-5c0f-fd52-90c2-b8dbe9e383fe/Copy_of_3._2778-1284-Ahri_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/86/88/bb8688dd-e5d8-8a59-39fa-f0cc2861d18a/Copy_of_4._2778-1284-Lux_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/c9/ab/efc9abf1-9b45-5c9d-bac6-165c841f479c/Copy_of_5._2778-1284-Lee_Sin_vi_VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/8e/25/228e2598-27c2-3126-a208-ef9dee154b8b/Copy_of_6._2778-1284-Seraphine_vi_VN.jpg/1920x1920bb.jpg"
+    ],
+    "isHot": false,
+    "rating": 3.7,
+    "version": "v7.3.0",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "VNG CORPORATION",
+    "status": "Mới Cập Nhật",
+    "features": [
+      "Map Sáng",
+      "Cam Xa",
+      "Vẽ ESP",
+      "Vẽ Khung",
+      "Ẩn Khi Lộ Tầm Nhìn",
+      "Vẽ Minimap & Trong Trận",
+      "Hiện Địch Rìa Màn Hình",
+      "Hiển Thị Rank Kẻ Địch",
+      "Bảng Thống Kê Ghép Trận",
+      "Hiện Tên & Bổ Trợ",
+      "Hiện Hồi Chiêu",
+      "Bảng Hồi Chiêu",
+      "Check Profile",
+      "Aim Định Hướng",
+      "Aim Đón Đầu",
+      "Auto Bán Đồ (có cainit ảo liqi ít thôi)",
+      "Mua Đồ Không Cần Biến Về (đã bảo ảo liqi ít thôi)",
+      "Auto Dùng Chiêu",
+      "Auto Né Chiêu",
+      "Auto Trừng Trị",
+      "Mod Skin & Mod Skin Runtime Full Effect",
+      "Mod Nút Bấm & Hiệu Ứng Nút Bấm",
+      "Mod Thông Báo Hạ & Hiệu Ứng Thông Báo Hạ",
+      "Stream Mode",
+      "Antiban kín, Nhấp Nhố mõm 9999 phiếu (Hãy chơi như 1 con người, đừng hóa thú)"
+    ],
+    "systemRequirements": {
+      "os": "iOS 15.0 trở lên / iPadOS 15.0+",
+      "processor": "Apple A11 Bionic trở lên",
+      "memory": "Tối thiểu 3 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 4 GB dung lượng trống"
+    },
+    "contactUrl": "https://apps.apple.com/vn/app/lmht-t%E1%BB%91c-chi%E1%BA%BFn/id1531280382?l=vi",
+    "tags": [
+      "Tốc Chiến",
+      "LMHT: Tốc Chiến",
+      "Liên Minh Huyền Thoại",
+      "Wild Rift",
+      "MOBA 5v5",
+      "ESP",
+      "Aim"
+    ]
+  },
+  {
     "id": "sausage-man",
     "slug": "sausage-man",
     "title": "Sausage Man v7.4 SVKey",
