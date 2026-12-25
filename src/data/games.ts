@@ -12,6 +12,81 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "duck-survival-dai-chien-zombie",
+    "slug": "duck-survival-dai-chien-zombie",
+    "title": "Duck Survival: Đại Chiến Zombie",
+    "category": "Di động",
+    "genre": "Sinh Tồn Thủ Thành / Nhập Vai Hành Động",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "Sinh tồn thủ thành ngày đêm cùng biệt đội vịt chống xác sống; bản tích hợp mở khóa One-Hit Kill, bất tử, bạo kích 100%, xây tháp 0 vàng, auto battle và reroll thẻ vô hạn.",
+    "fullDescription": "Duck Survival: Đại Chiến Zombie đưa bạn thành chỉ huy Căn cứ Người sống sót trên Đại lục Vịt: ban ngày thu thập tài nguyên, xây dựng và nâng cấp công trình phòng thủ, chiêu mộ các Anh hùng Vịt; ban đêm chống lại những đợt xác sống dồn dập để bảo vệ mái nhà cuối cùng. Bản tích hợp dành cho iOS bổ sung One-Hit Kill bão hòa HP thật, nhân sát thương, bất tử, bạo kích 100% (Siêu Bạo/Tuyệt Hảo), xuyên giáp, xây tháp 0 vàng, nam châm hút Exp & đồ rơi, đóng băng quái & Boss, Skip PVP 100%, thắng ngay màn hiện tại, ép phẩm chất thẻ BD, 99 ô kỹ năng, reroll thẻ vô hạn và Auto-Battle mọi chế độ.",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/a7/cc/23a7cc54-4dd9-c17c-5b96-a570e966ab72/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
+    "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/d2/eb/78d2eb0d-8c2a-c7e7-b582-4451adef5bdc/_U7f8e_U5999_U697c_U9876_U5927_U6218boss-2622x1206-VN.jpg/1920x1920bb.jpg",
+    "gallery": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/d2/eb/78d2eb0d-8c2a-c7e7-b582-4451adef5bdc/_U7f8e_U5999_U697c_U9876_U5927_U6218boss-2622x1206-VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/14/01/7d14016b-e031-d7fd-fe70-2c05f8a83e30/02-2622x1206-VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/07/da/8c07da02-ee0a-3e0b-05be-56ff89b97d7f/03-2622x1206-VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/3e/42/683e42b0-2438-0358-be22-8648b69dcfc9/04-2622x1206-VN.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/93/74/37937425-a570-dad9-016d-58c44d88e35f/05-2622x1206-VN.jpg/1920x1920bb.jpg"
+    ],
+    "isHot": false,
+    "rating": 4.9,
+    "version": "v1.1.6",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "NEW LIGHT ENTERTAINMENT AND TECHNOLOGY JOINT STOCK COMPANY",
+    "status": "Mới Cập Nhật",
+    "features": [
+      "Sinh Tồn & Sát Thương: One-Hit Kill Bão Hòa HP Thật",
+      "Sinh Tồn & Sát Thương: Nhân Sát Thương Phe Ta",
+      "Sinh Tồn & Sát Thương: Bất Tử",
+      "Sinh Tồn & Sát Thương: Đạn Xuyên Mục Tiêu",
+      "Sinh Tồn & Sát Thương: Không Hồi Chiêu Kỹ Năng",
+      "Sinh Tồn & Sát Thương: Tốc Độ Chạy",
+      "Bạo Kích & Xuyên Phá: Chế Độ Bạo Kích: Tắt / 100% Chí Mạng / 100% Siêu Bạo (x3) / 100% Tuyệt Hảo (x10)",
+      "Bạo Kích & Xuyên Phá: Nhân Sát Thương Bạo Kích",
+      "Bạo Kích & Xuyên Phá: Xuyên Giáp + Chống Né + Xóa Phạt Lực Chiến",
+      "Tiện Ích: Bỏ Qua Quảng Cáo & Nhận Thưởng Ngay (2 Lớp)",
+      "Công Trình & Phòng Thủ: Xây & Nâng Cấp Tháp / Đập Búa 0 Vàng",
+      "Tài Nguyên & Nam Châm: Vàng Trong Trận Không Giảm",
+      "Tài Nguyên & Nam Châm: Hệ Số Vàng Nhặt Trong Trận",
+      "Tài Nguyên & Nam Châm: Đầy 10/10 Nước Thánh Đua Top Anh Hùng",
+      "Tài Nguyên & Nam Châm: Nam Châm Hút Exp & Đồ Rơi",
+      "Tài Nguyên & Nam Châm: Thu Nhặt Tức Thì Không Đợi Bay",
+      "Khống Chế Quái & Boss: Đóng Băng AI Quái & Boss",
+      "Khống Chế Quái & Boss: Giảm Sát Thương Quái Gây Ra",
+      "Chiến Thắng & Skip PVP: Mở Nút Skip PVP & Tỷ Lệ Thắng Skip 100%",
+      "Chiến Thắng & Skip PVP: Quét Sạch Đợt Quái Hiện Tại",
+      "Chiến Thắng & Skip PVP: Thắng Ngay Đêm/Màn Hiện Tại (Bảo Vệ 5 Tầng)",
+      "Thẻ Kỹ Năng BD & Reroll: Ép Phẩm Chất Thẻ BD: Tắt / Từ Tím/Vàng+ / Luôn Cam/Đỏ (Cao Nhất) / Ưu Tiên Đề Xuất & Sao Cao",
+      "Thẻ Kỹ Năng BD & Reroll: Nhận Cả 3/N Thẻ Kỹ Năng Khi Chọn",
+      "Thẻ Kỹ Năng BD & Reroll: Mở Khóa 99 Ô Kỹ Năng BD Chủ Động & Bị Động",
+      "Thẻ Kỹ Năng BD & Reroll: Reroll Thẻ Vô Hạn Miễn Phí (Bypass Server)",
+      "Thẻ Kỹ Năng BD & Reroll: Bỏ Qua Hoạt Ảnh Vòng Quay & Hộp Thẻ",
+      "Tốc Độ & Auto Thông Minh: Tốc Độ Trận Đấu Không Bị Reset",
+      "Tốc Độ & Auto Thông Minh: Mở Khóa Auto-Battle Mọi Chế Độ",
+      "Tốc Độ & Auto Thông Minh: AI Tự Chọn Thẻ BD Tối Ưu (0.05s)"
+    ],
+    "systemRequirements": {
+      "os": "iOS 15.0 trở lên / iPadOS 15.0+",
+      "processor": "Apple A11 Bionic trở lên",
+      "memory": "Tối thiểu 3 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 3 GB dung lượng trống"
+    },
+    "contactUrl": "https://apps.apple.com/vn/app/duck-survival-%C4%91%E1%BA%A1i-chi%E1%BA%BFn-zombie/id6810107259?l=vi",
+    "tags": [
+      "Duck Survival",
+      "Đại Chiến Zombie",
+      "Sinh Tồn Thủ Thành",
+      "Nhập Vai",
+      "Xây Căn Cứ",
+      "Auto Battle"
+    ]
+  },
+  {
     "id": "toc-chien",
     "slug": "toc-chien",
     "title": "Tốc Chiến",
