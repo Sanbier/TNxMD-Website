@@ -954,7 +954,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Đấu trường đua xe tốc độ 3D huyền thoại của VNG với bộ tinh chỉnh động cơ, auto CWW/WCW, mở khóa Cơ Giáp T-Series và auto đua 120 map replay.",
     "fullDescription": "ZingSpeed Mobile mang đến những đường đua rực lửa đòi hỏi kỹ năng Drift và kiểm soát N2O điêu luyện. Bản tích hợp nâng cấp toàn diện hệ thống truyền động xe đua, hỗ trợ tự động bắn Boost CWW/WCW chuẩn xác, đồng bộ kho Siêu Xe và Cơ Giáp T-Series ra sảnh lẫn trong trận, kèm hệ thống Auto Replay 120 bản đồ cày trận tự động 24/7 trên iOS.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/37/b6/b337b68e-aa18-c58f-27ad-10b2027b3d73/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/19/04/0219046b-5a68-0878-7bf4-9c5c0cbf6811/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/c8/54/19c85421-ca55-5a1a-f75e-a60efa6cdd62/1.jpg/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/c8/54/19c85421-ca55-5a1a-f75e-a60efa6cdd62/1.jpg/1920x1920bb.jpg",
@@ -1073,7 +1073,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Bảo vệ Tháp Phép Thuật cùng đồng đội trong Magic Defense với sát thương x100, mở khóa toàn bộ tướng Lv15, phép thuật thức tỉnh và bộ skin đỏ.",
     "fullDescription": "Magic Defense: Co-op Wizard TD đưa người chơi vào cuộc chiến bảo vệ tòa tháp ma thuật cuối cùng trước binh đoàn quái vật bóng tối. Bản tích hợp cung cấp sức mạnh toàn diện: nhân sát thương lên tới 100x, đóng băng quái, tự động thắng màn, mở khóa toàn bộ anh hùng cấp 15, thức tỉnh phép thuật tối đa, mở full skin cùng đặc quyền VVIP không quảng cáo.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/65/f3/df65f3a0-d07a-87b4-1279-b90e4619a932/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/e1/ce/51e1ce11-e8fc-c6ae-7ca0-70a8470c506a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/51/b0/4551b07b-ca5e-4e82-81cb-bc411b9eed1e/ASO_EN_IOS_shot1.png/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/51/b0/4551b07b-ca5e-4e82-81cb-bc411b9eed1e/ASO_EN_IOS_shot1.png/1920x1920bb.jpg",
@@ -1130,7 +1130,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Sinh tồn giữa đại dịch đột biến bằng chiến thuật sắp xếp Balo vũ khí kết hợp 1 hit diệt quái, đóng băng mục tiêu, thêm vàng và auto ghép đồ.",
     "fullDescription": "ZAWar: Survival VN đặt bạn vào vai chiến binh cuối cùng bảo vệ căn cứ nhân loại trước làn sóng quái vật cơ khí và đột biến. Bản tích hợp giúp tối ưu hoàn toàn trải nghiệm: 1 hit diệt quái, bất tử, đóng băng quái vật, không giới hạn hồi chiêu, mở rộng tầm bắn tối đa, cộng vàng trực tiếp trong trận, tự động chọn thẻ kỹ năng và tự ghép trang bị.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/19/c8/b219c873-a232-53bc-7810-3344ccba22e8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/50/e3/f950e3bd-e8e4-a2e9-9a81-337858b8fb4b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/96/01/34960132-9ad7-e20c-8b61-e974bb39547b/1242x2688_-_DO_HOA_CHIBI_TAN_THE__U2013_DA_TAY_U002c_DA_MAT__U200b_copy.jpg/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/96/01/34960132-9ad7-e20c-8b61-e974bb39547b/1242x2688_-_DO_HOA_CHIBI_TAN_THE__U2013_DA_TAY_U002c_DA_MAT__U200b_copy.jpg/1920x1920bb.jpg",
@@ -1186,7 +1186,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Thủ thành hợp nhất anh hùng phong cách Pixel với 1 hit quái và boss, bội số sát thương x50, qua wave nhanh, thắng hoàn hảo 3 sao và tốc độ x10.",
     "fullDescription": "Pixel Defenders: Merge TD Game mang đến thế giới thủ thành pixel đầy màu sắc lấy cảm hứng từ Fortias Saga, nơi bạn triệu hồi và hợp nhất đội hình anh hùng chống lại những đợt quái bất tận. Bản tích hợp hỗ trợ 1 hit hạ gục cả quái lẫn Boss, nhân sát thương x50, bất tử, chuyển wave tức thì, đạt chiến thắng hoàn hảo 3 sao và bỏ qua quảng cáo nhận thưởng.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/dd/31/eddd31db-8ed8-799e-d668-e18d3c32a727/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/89/0d/b8890d2a-c458-8669-18eb-9b96121c92e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/49/81/c849811a-2c66-5a78-6454-60d1b40d4302/1.1290x2796.png/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/49/81/c849811a-2c66-5a78-6454-60d1b40d4302/1.1290x2796.png/1920x1920bb.jpg",
@@ -1242,7 +1242,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Phiêu lưu hành động ARPG pixel đỉnh cao trong thế giới Soul Knight với bộ công cụ chiến đấu toàn diện, auto dungeon Pandora, loot đồ đỏ và tối ưu đồ họa.",
     "fullDescription": "Kỵ Sĩ Nguyên Khí Tiền Truyện (Soul Knight Prequel) đưa người chơi vào thế giới pixel hoài cổ đầy cuốn hút với lối chơi cày cuốc ARPG chặt chém thời gian thực. Bản tích hợp cao cấp hỗ trợ đầy đủ 6 phân hệ tính năng: từ bất tử, no CD, one hit, tùy chỉnh sát thương đến tự động tele, auto đánh, tự nhặt trang bị Thái Cổ/Viễn Cổ/Tai Họa, vượt ải Pandora cấp tốc và công cụ tối ưu FPS mượt mà cho mọi dòng máy iOS.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/1a/77/3e1a771e-f679-4d71-5140-b89060b34f4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/7e/c5/5e7ec5f0-cc44-1d43-72a8-5f2aa8395d24/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/6a/f9/1a6af976-cbd5-bf1f-121b-2ddf7c1435bb/ios_2796_1290__U82f1.jpg/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/6a/f9/1a6af976-cbd5-bf1f-121b-2ddf7c1435bb/ios_2796_1290__U82f1.jpg/1920x1920bb.jpg",
@@ -1307,7 +1307,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Đấu trường sinh tồn phong cách Mini World sống động trên iOS với hệ thống ngắm bắn và định vị quang học nâng cao.",
     "fullDescription": "Mini World Royale mang thế giới khối hộp độc đáo vào đấu trường sinh tồn kịch tính. Người chơi tham gia các trận chiến thời gian thực, thu thập trang bị và sinh tồn giữa hàng chục đối thủ trên nền tảng iOS.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/db/35/e6db3559-bfa7-081c-7210-329187a8dc2b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/12/8d/90128db9-c3cd-bd53-fecc-8cd6ac71618e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/c8/5b/5ec85be0-3bd1-a464-2928-5476ae82becf/A_U0309NH_1_VI.png/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/c8/5b/5ec85be0-3bd1-a464-2928-5476ae82becf/A_U0309NH_1_VI.png/1920x1920bb.jpg",
@@ -1523,7 +1523,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Đấu trường MOBA 5v5 số 1 Việt Nam trên nền tảng iOS với đồ họa ProMotion 120 FPS và thao tác điều khiển mượt mà.",
     "fullDescription": "Garena Liên Quân Mobile khẳng định vị thế đỉnh cao Esports di động. Hơn 110 tướng chiến thuật với bộ kỹ năng độc nhất, liên tục cập nhật mùa giải mới và các đấu trường xếp hạng khốc liệt trên iPhone và iPad.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/2a/f4/5c2af473-1c0e-e7cc-a3ad-d06c442c1b0b/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/db/83/3fdb836a-2012-28e5-ef34-45ff04c15708/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/fa/bf/63fabfdf-cdaa-1d6a-d9c5-df41c151e21b/1.jpg/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/fa/bf/63fabfdf-cdaa-1d6a-d9c5-df41c151e21b/1.jpg/1920x1920bb.jpg",
@@ -1576,7 +1576,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Chiến trường đại chiến robot cơ giới 6v6 hoành tráng với hỏa lực tối tân và hiệu ứng đồ họa 3D sống động trên iOS.",
     "fullDescription": "Mech Wars đưa bạn vào buồng lái của các chiến binh robot vũ trang hạng nặng. Nâng cấp vũ khí, tùy biến hỏa lực tầm xa và thống trị các đấu trường sinh tử nhiều người chơi trên iPhone và iPad.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/d8/11/04d81160-faa9-01fd-8620-3bf47549fc6c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/93/bf/4293bfd2-660c-a6e3-4439-6e0ccd927179/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/16/c8/2016c8a0-c7a1-873c-c0e0-42afe55f79df/3.png/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/16/c8/2016c8a0-c7a1-873c-c0e0-42afe55f79df/3.png/1920x1920bb.jpg",
@@ -1629,7 +1629,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Tuyệt phẩm nhập vai hành động Roguelike nhịp độ cao từ ChillyRoom với đồ họa Pixel vẽ tay đỉnh cao trên iOS.",
     "fullDescription": "Otherworld Legends đưa các chiến binh từ không gian và thời gian khác nhau đến thử thách ảo ảnh của Asurendra. Làm chủ võ thuật, thu thập cổ vật huyền bí và đánh bại những đối thủ tàn bạo nhất trong thế giới Roguelike đặc sắc.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/64/0b/90640b42-cb5c-f889-4938-65dd6087a231/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/7b/15/e07b15a9-756e-2afe-35b8-bbb302caa9d2/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/1c/30/381c30bf-963c-8e7d-336e-85f415099d95/1.jpg/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/1c/30/381c30bf-963c-8e7d-336e-85f415099d95/1.jpg/1920x1920bb.jpg",
@@ -1679,7 +1679,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Hành trình phiêu lưu nhập vai rèn đúc trang bị và phát triển sức mạnh nhàn rỗi bất tận trên iOS.",
     "fullDescription": "Banecraft : Idle RPG đưa người chơi vào vương quốc huyền bí nơi bạn chế tạo vũ khí huyền thoại, bồi dưỡng nhân vật và tự động thu thập chiến lợi phẩm ngay cả khi offline trên iPhone và iPad.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/d6/df/7ad6df38-c89d-3115-8c9c-0c38005ba6fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/5a/4b/3e5a4b6b-4739-6f7a-9800-0e570bdc62f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/85/26/048526cb-13d4-6ba1-b241-0cdb1c08eeed/cd_1000_en_1242x2208_ios5.5_hms_260819-1.png/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/85/26/048526cb-13d4-6ba1-b241-0cdb1c08eeed/cd_1000_en_1242x2208_ios5.5_hms_260819-1.png/1920x1920bb.jpg",
@@ -1725,7 +1725,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Thế giới vũ đạo, âm nhạc và thời trang đỉnh cao chuẩn Audition Mobile từ VTC Game với đồ họa 3D lộng lẫy, kết nối bạn bè và sàn nhảy sôi động trên iOS.",
     "fullDescription": "Au 2 là tựa game âm nhạc và vũ đạo thời trang số 1 trên di động do VTC Game phát hành. Người chơi đắm chìm trong các giai điệu hot trend hàng đầu, thỏa sức so tài vũ đạo với hàng loạt chế độ nhảy huyền thoại và kho thời trang lộng lẫy hàng triệu phong cách.\n\nCơ chế ghép đôi, kết hôn, sảnh chờ 3D tự do và hệ thống thú cưng đa dạng mang đến trải nghiệm giao lưu xã hội tuyệt vời nhất trên iOS.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/f9/a9/f2f9a93d-8d68-b769-475b-79718573e812/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/f4/9a/cdf49a37-e86a-ed39-3ecd-7fec2ae0bc0d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/8d/31/8a/8d318ad9-c5f1-e9c5-10b5-3847a4bb27a0/1b89af93-9702-4868-a721-e114fbc3d349_1._Game_Am_Nhac.png/1920x1920bb.png",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/8d/31/8a/8d318ad9-c5f1-e9c5-10b5-3847a4bb27a0/1b89af93-9702-4868-a721-e114fbc3d349_1._Game_Am_Nhac.png/1920x1920bb.png",
@@ -1786,7 +1786,7 @@ export const GAMES: Game[] = [
     ],
     "shortDescription": "Tựa game hành động Roguelike Hack & Slash đỉnh cao từ Com2uS với nhịp độ chiến đấu vũ bão, đồ họa anime hiện đại và hệ thống kỹ năng biến ảo trên iOS.",
     "fullDescription": "Soul Strike: Tận Thế là siêu phẩm nhập vai hành động Roguelike nhịp độ cao đưa người chơi vào chiến trường diệt quái bất tận. Tự do kết hợp hàng trăm kỹ năng, trang bị và đồng minh để càn quét các đợt quái vật hung bạo.\n\nTối ưu hóa mượt mà cho các thiết bị iPhone và iPad với tốc độ khung hình cao, cơ chế chiến đấu nhanh và phong cách đồ họa đặc sắc.",
-    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/16/12/2c1612f7-8317-01d6-9e77-bf6db24fad71/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/cb/90/a5cb90b5-0ec1-979c-2887-46014f0a341d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
     "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/b8/5b/d6b85b80-0577-5c19-9701-eb4885e70bf4/iphone_2688x1242_en_01.png/1920x1920bb.jpg",
     "gallery": [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/b8/5b/d6b85b80-0577-5c19-9701-eb4885e70bf4/iphone_2688x1242_en_01.png/1920x1920bb.jpg",
