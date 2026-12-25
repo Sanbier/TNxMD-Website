@@ -12,6 +12,82 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "riorise-tro-choi-cua-cuoc-song",
+    "slug": "riorise-tro-choi-cua-cuoc-song",
+    "title": "RioRise – Trò Chơi Của Cuộc Sống",
+    "category": "Di động",
+    "genre": "Thế Giới Mở Hành Động & Đua Xe",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "Thế giới mở đua xe và hành động đầy phiêu lưu với nhiệm vụ, multiplayer; bản tích hợp bổ sung Auto Aim, ESP 2D, Bone ESP, tăng tốc và Stream Mode.",
+    "fullDescription": "RioRise – Trò Chơi Của Cuộc Sống đưa bạn vào thế giới mở rộng lớn nơi đua xe, hành động và phiêu lưu hòa quyện: lái xe qua những thành phố nhộn nhịp, tùy chỉnh xe, hoàn thành nhiệm vụ, khám phá kho báu và chơi multiplayer cùng bạn bè. Bản tích hợp dành cho iOS bổ sung bộ công cụ hỗ trợ ngắm và ESP: Auto Aim, khóa tâm 2, kiểm tra vật cản, lọc đồng đội theo màu tên, Aim địch theo phe (Sói/Cảnh Sát/Quân Đội), aim đón đầu, no recoil, ESP 2D, Bone ESP, tia định vị, tăng tốc nhân vật, tùy chỉnh FOV/tâm 2 và Stream Mode.",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/49/ea/d449ea6c-7c66-f4f4-408b-18682c86d2c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/de/b4/7adeb446-5fe2-ff72-f33f-474aaed02daf/F1_1.png/1920x1920bb.jpg",
+    "gallery": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/de/b4/7adeb446-5fe2-ff72-f33f-474aaed02daf/F1_1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/80/a8/b980a85b-ee81-2438-a4c9-61b439c9c030/f2_1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4b/88/894b885b-1e0a-4cbc-f842-a63fbf487efc/F4_1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/6b/2e/716b2ea9-716a-3c3a-f222-4350abdf0335/F4_2.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/5c/07/715c0711-b70c-9d50-00cc-7573240bf20d/F5_1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/3a/78/363a7892-060c-d88c-09fd-eebb1e7dc9e0/F6_1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/19/c4/5a19c439-da02-ccbe-bc1c-c2e7ac2f7326/F7_1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/0f/33/540f33d0-ce76-e9fe-08af-2f429563323b/F8_1.png/1920x1920bb.jpg"
+    ],
+    "isHot": false,
+    "rating": 4.5,
+    "version": "v2.13.0",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "Novabits Ltd",
+    "status": "Mới Cập Nhật",
+    "features": [
+      "Hỗ Trợ Ngắm & Không Giật: Hiện Nút Nổi Auto Aim Ngoài Màn Hình",
+      "Hỗ Trợ Ngắm & Không Giật: Auto Aim Tự Động (Nhấn Là Aim)",
+      "Hỗ Trợ Ngắm & Không Giật: Aim Khóa Tâm 2 Khi Nhấn Bắn",
+      "Hỗ Trợ Ngắm & Không Giật: Kiểm Tra Vật Cản (Wall Check)",
+      "Hỗ Trợ Ngắm & Không Giật: Lọc Đồng Đội Theo Màu Tên Trên Đầu",
+      "Hỗ Trợ Ngắm & Không Giật: Chế Độ Màu Tên Địch / Đồng Đội (Trên Đầu): Tự Động (Khác Màu Mình + Khóa Màu Địch) / Chỉ Aim Địch Xanh Lá Đậm (Sói) / Chỉ Aim Địch Xanh Đậm (Cảnh Sát) / Chỉ Aim Địch Nâu Đậm (Quân Đội) / Chỉ Aim Địch: Sói + Cảnh Sát + Quân Đội / Chỉ Aim Địch Tên Màu Đỏ / Bỏ Qua Đồng Đội Xanh Lá / Sói / Bỏ Qua Đồng Đội Xanh Dương / Cảnh Sát / Bỏ Qua Đồng Đội Nâu / Vàng / Cam / Bỏ Qua Đồng Đội Tím / Hồng / Tự Động + Bỏ Qua Cùng Skin Nhân Vật",
+      "Hỗ Trợ Ngắm & Không Giật: Aim Địch Xanh Lá Đậm (Sói)",
+      "Hỗ Trợ Ngắm & Không Giật: Aim Địch Xanh Đậm (Cảnh Sát)",
+      "Hỗ Trợ Ngắm & Không Giật: Aim Địch Nâu Đậm (Quân Đội)",
+      "Hỗ Trợ Ngắm & Không Giật: Khóa Cứng Địch Đang Bắn (Chống Nhảy Tâm)",
+      "Hỗ Trợ Ngắm & Không Giật: Aim Đón Đầu Theo Tốc Độ Chạy Nhân Vật",
+      "Hỗ Trợ Ngắm & Không Giật: Vị Trí Xương Aim (Target): Đầu (Head) / Cổ (Neck) / Ngực (Chest)",
+      "Hỗ Trợ Ngắm & Không Giật: Không Giật & Không Nở Tâm (No Recoil)",
+      "Hiển Thị ESP 2D • Khung Xương & Tốc Độ: Khung Hiển Thị ESP 2D Tối Giản",
+      "Hiển Thị ESP 2D • Khung Xương & Tốc Độ: Hiện Khung Xương Thật (Bone ESP)",
+      "Hiển Thị ESP 2D • Khung Xương & Tốc Độ: Tia Định Vị Toàn Bộ & Ngoài Màn Hình",
+      "Hiển Thị ESP 2D • Khung Xương & Tốc Độ: Tăng Tốc Nhân Vật (Speed)",
+      "Hiển Thị ESP 2D • Khung Xương & Tốc Độ: Hệ Số Tốc Độ Chạy",
+      "Thông Số Vòng FOV Aim & Tốc Độ: Bán Kính FOV Aim (pt)",
+      "Thông Số Vòng FOV Aim & Tốc Độ: Tốc Độ Bám Tâm Camera (%)",
+      "Thông Số Vòng FOV Aim & Tốc Độ: Độ Đón Đầu Khi Địch Chạy (ms)",
+      "Thông Số Vòng FOV Aim & Tốc Độ: Hệ Số Tốc Độ Chạy",
+      "Tùy Chỉnh Vòng FOV & Tâm 2: Hiện Vòng FOV & Tâm 2 Phụ Trợ",
+      "Tùy Chỉnh Vòng FOV & Tâm 2: Tinh Chỉnh Tâm 2 Trục X",
+      "Tùy Chỉnh Vòng FOV & Tâm 2: Tinh Chỉnh Tâm 2 Trục Y",
+      "Hiển Thị & Quay Màn Hình: Chế Độ Ẩn Quay Phim (Stream Mode)"
+    ],
+    "systemRequirements": {
+      "os": "iOS 15.6 trở lên / iPadOS 15.6+",
+      "processor": "Apple A11 Bionic trở lên",
+      "memory": "Tối thiểu 3 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 3 GB dung lượng trống"
+    },
+    "contactUrl": "https://apps.apple.com/vn/app/riorise-tr%C3%B2-ch%C6%A1i-c%E1%BB%A7a-cu%E1%BB%99c-s%E1%BB%91ng/id6754635946?l=vi",
+    "tags": [
+      "RioRise",
+      "Trò Chơi Của Cuộc Sống",
+      "Thế Giới Mở",
+      "Đua Xe",
+      "Hành Động",
+      "Auto Aim",
+      "ESP 2D"
+    ]
+  },
+  {
     "id": "anh-hung-bat-diet",
     "slug": "anh-hung-bat-diet",
     "title": "Anh Hùng Bất Diệt",
