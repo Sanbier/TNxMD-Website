@@ -52,6 +52,7 @@ git push -u origin main
 
 ### A. Dữ liệu nội dung (sửa thường xuyên nhất)
 - `src/data/games.ts`: Toàn bộ danh sách game hiển thị trên web (tên, `slug`, mô tả ngắn/dài, phiên bản `version`, ảnh `coverImage` / `bannerImage` / `gallery`, tính năng `features`, trạng thái `status`, cấu hình máy, `isHot`, `tags`, `contactUrl`...).
+- **Video gameplay (tuỳ chọn):** đặt file `.mp4` (H.264/AAC, `+faststart`) và ảnh poster `.jpg` vào `public/videos/`, sau đó thêm `videoUrl` + `videoPoster` (đường dẫn dạng `/videos/...`) vào object game tương ứng trong `src/data/games.ts`. Trang chi tiết sẽ tự hiển thị mục **“Video Trải Nghiệm”**; game không có 2 trường này sẽ không hiện mục video.
 - `src/types/game.ts`: Định nghĩa kiểu TypeScript cho `Game`, `Platform` (`"iOS" | "iPadOS"`), `GameStatus` (`"Đang Hoạt Động" | "Mới Cập Nhật" | "Nổi Bật" | "HOT" | "Bảo Trì"`), `GameCategory`, `ContactChannels`.
 - `src/config/contacts.ts`: Link liên hệ mặc định (`telegram`, `zalo`, `managerTelegram`).
 - `public/logo.png`, `src/app/icon.png`, `src/app/apple-icon.png`: Logo và icon trình duyệt.

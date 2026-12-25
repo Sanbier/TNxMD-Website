@@ -1733,6 +1733,8 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/69/5b/ad/695bad2e-826d-a4f2-ed9a-aac391fe10c5/6c5bce6f-0b9e-4b8f-aff4-1e3bb1b88345_3._Ket_hon.png/1920x1920bb.png",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/e0/e4/5c/e0e45cb1-4726-ff20-f40d-653c8796026b/cc05cfad-9c3c-4dbd-a69b-eb221ad14a65_4._Baby.png/1920x1920bb.png"
     ],
+    "videoUrl": "/videos/au-2-audition-mobile.mp4",
+    "videoPoster": "/videos/au-2-audition-mobile-poster.jpg",
     "isHot": true,
     "rating": 4.9,
     "version": "v23.5",
@@ -1936,6 +1938,8 @@ export function toGameDetailItem(g: Game): GameDetailItem {
     coverImage: g.coverImage,
     bannerImage: g.bannerImage,
     gallery: g.gallery,
+    ...(g.videoUrl ? { videoUrl: g.videoUrl } : {}),
+    ...(g.videoPoster ? { videoPoster: g.videoPoster } : {}),
     isHot: g.isHot,
     rating: g.rating,
     version: g.version,

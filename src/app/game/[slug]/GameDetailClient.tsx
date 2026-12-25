@@ -13,6 +13,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Wrench,
+  Video,
 } from "lucide-react";
 import { GameDetailItem, RelatedGameItem } from "@/types/game";
 import { appleCdnLoader, getAppleThumbnailUrl } from "@/lib/imageLoader";
@@ -385,6 +386,56 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
             </Link>
           </div>
         </div>
+
+        {/* Experience Video (optional per game) */}
+        {game.videoUrl && (
+          <div className="mt-10 pt-10 border-t border-white/[0.1]">
+            <div
+              onPointerMove={handleGlassSpotlightMove}
+              onPointerLeave={handleGlassSpotlightLeave}
+              className="rounded-3xl glass-panel-2 glass-spotlight p-4 sm:p-5"
+            >
+              <div className="flex items-center justify-between gap-3 border-b border-white/[0.1] pb-3 mb-4">
+                <div className="flex items-center gap-2">
+                  <span className="p-1.5 rounded-lg bg-blue-500/15 border border-blue-400/35 shadow-[inset_0_1px_0_rgba(255,255,255,0.25)]">
+                    <Video className="w-4 h-4 text-blue-400" />
+                  </span>
+                  <h2 className="text-base sm:text-lg font-bold text-white font-gaming tracking-wide uppercase">
+                    Video Trải Nghiệm
+                  </h2>
+                </div>
+                <span className="hidden sm:inline-flex text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full glass-pill-2 text-blue-200 whitespace-nowrap shrink-0">
+                  Gameplay {game.title}
+                </span>
+              </div>
+
+              <div className="relative w-full overflow-hidden rounded-2xl bg-black ring-1 ring-white/15 shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  width={1280}
+                  height={592}
+                  poster={game.videoPoster || game.bannerImage}
+                  className="w-full h-auto max-h-[75vh] object-contain bg-black"
+                  aria-label={`Video gameplay ${game.title}`}
+                >
+                  <source src={game.videoUrl} type="video/mp4" />
+                  Trình duyệt của bạn không hỗ trợ phát video.{" "}
+                  <a href={game.videoUrl} className="text-blue-300 underline">
+                    Tải video
+                  </a>
+                </video>
+              </div>
+
+              <p className="mt-3 text-xs text-slate-400">
+                Video gameplay thực tế của{" "}
+                <strong className="text-slate-200">{game.title}</strong> trên
+                iOS.
+              </p>
+            </div>
+          </div>
+        )}
 
         {/* Related Games Frosted Glass Carousel (Vertical scroll unlocked + 120Hz GPU scroll track) */}
         {relatedGames.length > 0 && (

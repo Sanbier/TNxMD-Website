@@ -43,6 +43,8 @@ export interface Game {
   coverImage: string;
   bannerImage: string;
   gallery: string[];
+  videoUrl?: string;
+  videoPoster?: string;
   isHot: boolean;
   rating: number;
   version: string;
@@ -97,6 +99,8 @@ export interface GameDetailItem {
   coverImage: string;
   bannerImage: string;
   gallery: string[];
+  videoUrl?: string;
+  videoPoster?: string;
   isHot: boolean;
   rating: number;
   version: string;
