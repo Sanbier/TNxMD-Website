@@ -12,6 +12,79 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "quac-quac-chien-binh",
+    "slug": "quac-quac-chien-binh",
+    "title": "Quác Quác Chiến Binh",
+    "category": "Di động",
+    "genre": "Phiêu Lưu Bắn Trứng / Giải Đố Vật Lý",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "Phiêu lưu cùng Thuyền trưởng Vịt và đội quân chim siêu năng lực, bắn trứng nảy vật lý dọn quái; bản tích hợp mở khóa 1-Hit, bất tử, sát thương quân đoàn, aimlock bắn tỉa, tự động câu cá/lãnh địa và auto thắng.",
+    "fullDescription": "Quác Quác Chiến Binh đưa bạn vào vai Thuyền trưởng Vịt trên con thuyền kỳ diệu, giải cứu những người bạn chim siêu năng lực và dùng máy bắn trứng bật nảy để tiêu diệt quái vật, thu thập tài nguyên, mở trứng và khám phá đại dương. Bản tích hợp dành cho iOS mở khóa 1-Hit, bất tử, sát thương quân đoàn, tăng số lượng đạn, sát thương chí mạng, đầy năng lượng tuyệt kỹ, không hồi chiêu Linh Hồn & Thần, đóng băng quái, tăng độ dài thước ngắm, đổi BUFF vô hạn & chọn cả 3 BUFF; dọn sạch đợt quái, tự động thắng/khiêu chiến, giải cứu mode, ESP/AimLock bắn tỉa, tự động câu cá/lãnh địa, thắng mini-game và mở khóa cổng hệ thống.",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/06/d7/d006d70a-3b14-51e2-4aeb-2da4bf95c75f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/c9/f6/53c9f60a-1b53-32a4-f7d5-6ec667754e43/1.jpg/1920x1920bb.jpg",
+    "gallery": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/c9/f6/53c9f60a-1b53-32a4-f7d5-6ec667754e43/1.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/eb/d5/0bebd54d-ce04-910c-af34-fd7af37bbb60/2.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/b6/38/7db63849-b5a9-7eac-faaf-51241d436f64/3.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/03/8a/2d038a5e-2974-8fc7-1f4d-d16b701e851a/4.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/13/f1/a613f1a0-c509-87ee-7c58-86d864c75c80/5.jpg/1920x1920bb.jpg"
+    ],
+    "isHot": false,
+    "rating": 4.9,
+    "version": "v1.3.25",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "WEPLAY SOFTWARE CO., LIMITED",
+    "status": "Mới Cập Nhật",
+    "features": [
+      "Sát Thương & Phòng Thủ: 1-Hit",
+      "Sát Thương & Phòng Thủ: Bất Tử",
+      "Sát Thương & Phòng Thủ: Sát Thương Quân Đoàn",
+      "Sát Thương & Phòng Thủ: Tăng Số Lượng Đạn Bắn",
+      "Sát Thương & Phòng Thủ: Sát Thương Chí Mạng",
+      "Sát Thương & Phòng Thủ: Đầy Năng Lượng Tuyệt Kỹ",
+      "Sát Thương & Phòng Thủ: Không Hồi Chiêu Linh Hồn & Thần",
+      "Sát Thương & Phòng Thủ: Đóng Băng Quái",
+      "Sát Thương & Phòng Thủ: Tăng Độ Dài Thước Ngắm",
+      "Sát Thương & Phòng Thủ: [Cực Hạn] Đổi BUFF Vô Hạn & Chọn Cả 3 BUFF",
+      "Sát Thương & Phòng Thủ: Tăng Tốc Độ Game",
+      "Thắng Nhanh Diệt Gọn: Dọn Sạch Đợt Quái Hiện Tại",
+      "Thắng Nhanh Diệt Gọn: Tự Động Thắng",
+      "Thắng Nhanh Diệt Gọn: Tự Động Khiêu Chiến",
+      "Giải Cứu Mode: Sát Thương & Chí Mạng",
+      "Giải Cứu Mode: Bất Tử",
+      "Giải Cứu Mode: Đạn Vô Hạn & Bắn Khi Di Chuyển",
+      "Giải Cứu Mode: Tốc Độ Chạy",
+      "Giải Cứu Mode: Dọn Sạch Quái",
+      "Đặc Quyền & Chế Độ Phụ: Bỏ Qua Quảng Cáo (Nhận Quà 0s)",
+      "Đặc Quyền & Chế Độ Phụ: ESP Định Vị Mục Tiêu Bắn Tỉa",
+      "Đặc Quyền & Chế Độ Phụ: Tự Khóa Tâm Bắn Tỉa (AimLock)",
+      "Đặc Quyền & Chế Độ Phụ: Tự Động Câu Cá",
+      "Đặc Quyền & Chế Độ Phụ: Tự Động Lãnh Địa",
+      "Đặc Quyền & Chế Độ Phụ: Thắng Ngay Mini-Game Đang Chơi",
+      "Tốc Độ & Hệ Thống: Mở Khóa Cổng Hệ Thống (Client)",
+      "Tốc Độ & Hệ Thống: Lá Chắn Chống Telemetry & Log"
+    ],
+    "systemRequirements": {
+      "os": "iOS 15.0 trở lên / iPadOS 15.0+",
+      "processor": "Apple A11 Bionic trở lên",
+      "memory": "Tối thiểu 3 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 4 GB dung lượng trống"
+    },
+    "contactUrl": "https://apps.apple.com/vn/app/qu%C3%A1c-qu%C3%A1c-chi%E1%BA%BFn-binh/id6771621945?l=vi",
+    "tags": [
+      "Quác Quác Chiến Binh",
+      "Bắn Trứng",
+      "Phiêu Lưu",
+      "Giải Đố",
+      "Auto Win",
+      "AimLock"
+    ]
+  },
+  {
     "id": "blood-strike",
     "slug": "blood-strike",
     "title": "Blood Strike",
