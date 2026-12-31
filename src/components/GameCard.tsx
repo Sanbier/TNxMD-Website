@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Star, ArrowRight, Eye, Smartphone, Apple } from "lucide-react";
+import { Star, ArrowRight, Eye, Smartphone, Apple, Download } from "lucide-react";
 import { CatalogGameItem } from "@/types/game";
 import { appleCdnLoader } from "@/lib/imageLoader";
 import {
@@ -76,10 +76,12 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
 
           {/* Bottom High-Contrast Rating & Version Micro-Pills (Flattened = 0 nested backdrop-filter) */}
           <div className="absolute bottom-1 sm:bottom-1.5 left-1 sm:left-1.5 right-1 sm:right-1.5 flex items-center justify-between text-[9px] sm:text-[10px] gap-1">
-            <span className="shrink-0 flex items-center gap-0.5 bg-slate-950/85 border border-white/20 px-1 sm:px-1.5 py-0.5 rounded-md text-amber-300 font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
-              <Star className="w-2.5 h-2.5 fill-amber-300 shrink-0" />
-              <span>{game.rating.toFixed(1)}</span>
-            </span>
+            {game.rating !== undefined && (
+              <span className="shrink-0 flex items-center gap-0.5 bg-slate-950/85 border border-white/20 px-1 sm:px-1.5 py-0.5 rounded-md text-amber-300 font-bold shadow-[inset_0_1px_0_rgba(255,255,255,0.22)]">
+                <Star className="w-2.5 h-2.5 fill-amber-300 shrink-0" />
+                <span>{game.rating.toFixed(1)}</span>
+              </span>
+            )}
             <span className="min-w-0 font-mono text-slate-200 bg-black/80 border border-white/15 px-1 sm:px-1.5 py-0.5 rounded-md font-semibold truncate shadow-[inset_0_1px_0_rgba(255,255,255,0.2)]">
               {game.version}
             </span>
@@ -146,23 +148,35 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
             </div>
 
             <div className="flex items-center gap-2 shrink-0">
-              <a
-                href={game.contactUrl || "https://apps.apple.com"}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3 py-2 sm:py-1.5 rounded-xl text-xs sm:text-[11px] font-bold text-slate-200 glass-btn-secondary hover:text-white active:scale-95 flex items-center gap-1.5 min-h-[36px]"
-                title="Chuyển đến App Store"
-                onClick={() =>
-                  showToast(
-                    "Đang mở App Store...",
-                    "Chuyển tiếp đến trang tải chính thức",
-                    "info"
-                  )
-                }
-              >
-                <Apple className="w-3.5 h-3.5 text-slate-300" />
-                <span>AppStore</span>
-              </a>
+              {game.contactUrl && (
+                <a
+                  href={game.contactUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3 py-2 sm:py-1.5 rounded-xl text-xs sm:text-[11px] font-bold text-slate-200 glass-btn-secondary hover:text-white active:scale-95 flex items-center gap-1.5 min-h-[36px]"
+                  title={
+                    game.contactLabel
+                      ? "Chuyển đến trang tải game"
+                      : "Chuyển đến App Store"
+                  }
+                  onClick={() =>
+                    showToast(
+                      game.contactLabel
+                        ? "Đang mở trang tải game..."
+                        : "Đang mở App Store...",
+                      "Chuyển tiếp đến trang tải chính thức",
+                      "info"
+                    )
+                  }
+                >
+                  {game.contactLabel ? (
+                    <Download className="w-3.5 h-3.5 text-slate-300" />
+                  ) : (
+                    <Apple className="w-3.5 h-3.5 text-slate-300" />
+                  )}
+                  <span>{game.contactLabel || "AppStore"}</span>
+                </a>
+              )}
 
               <Link
                 href={`/game/${game.slug}`}

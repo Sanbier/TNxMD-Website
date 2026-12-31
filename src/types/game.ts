@@ -46,7 +46,7 @@ export interface Game {
   videoUrl?: string;
   videoPoster?: string;
   isHot: boolean;
-  rating: number;
+  rating?: number;
   version: string;
   releaseDate: string;
   developer: string;
@@ -54,6 +54,7 @@ export interface Game {
   features: string[];
   systemRequirements?: SystemRequirements;
   contactUrl?: string;
+  contactLabel?: string;
   contactChannels?: ContactChannels;
   tags: string[];
   views?: string;
@@ -79,12 +80,13 @@ export interface CatalogGameItem {
   shortDescription: string;
   coverImage: string;
   isHot: boolean;
-  rating: number;
+  rating?: number;
   version: string;
   releaseDate: string;
   developer: string;
   status: GameStatus;
   contactUrl?: string;
+  contactLabel?: string;
   views?: string;
   searchIndex: string;
 }
@@ -102,12 +104,13 @@ export interface GameDetailItem {
   videoUrl?: string;
   videoPoster?: string;
   isHot: boolean;
-  rating: number;
+  rating?: number;
   version: string;
   developer: string;
   status: GameStatus;
   features: string[];
   contactUrl?: string;
+  contactLabel?: string;
   contactChannels?: ContactChannels;
 }
 

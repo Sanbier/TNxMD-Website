@@ -39,6 +39,9 @@ export function getAppleThumbnailUrl(src: string, targetWidth = 256): string {
  * tương thích 100% với bộ thu thập liên kết của Zalo, Telegram và Facebook.
  */
 export function getAppleOgImageUrl(src: string, targetWidth = 1200): string {
+  if (src.startsWith("/")) {
+    return `https://tnxmd.io.vn${src}`;
+  }
   if (!MZSTATIC_HOST_RE.test(src) || !MZSTATIC_SIZE_SUFFIX_RE.test(src)) {
     return src;
   }

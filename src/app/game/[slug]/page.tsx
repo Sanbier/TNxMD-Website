@@ -90,13 +90,17 @@ export default async function GameDetailPage({ params }: Props) {
       "@type": "Organization",
       name: game.developer,
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: game.rating.toFixed(1),
-      bestRating: "5.0",
-      worstRating: "1.0",
-      ratingCount: "120",
-    },
+    ...(game.rating !== undefined
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: game.rating.toFixed(1),
+            bestRating: "5.0",
+            worstRating: "1.0",
+            ratingCount: "120",
+          },
+        }
+      : {}),
   };
 
   return (

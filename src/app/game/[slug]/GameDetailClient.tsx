@@ -14,6 +14,7 @@ import {
   ChevronRight,
   Wrench,
   Video,
+  Download,
 } from "lucide-react";
 import { GameDetailItem, RelatedGameItem } from "@/types/game";
 import { appleCdnLoader, getAppleThumbnailUrl } from "@/lib/imageLoader";
@@ -199,11 +200,15 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
               Nhà phát triển:{" "}
               <strong className="text-white">{game.developer}</strong>
             </span>
-            <span aria-hidden="true" className="hidden sm:inline text-white/30">•</span>
-            <div className="flex items-center gap-1 text-amber-300 font-bold">
-              <Star className="w-4 h-4 fill-amber-300" />
-              <span>{game.rating.toFixed(1)} / 5.0</span>
-            </div>
+            {game.rating !== undefined && (
+              <>
+                <span aria-hidden="true" className="hidden sm:inline text-white/30">•</span>
+                <div className="flex items-center gap-1 text-amber-300 font-bold">
+                  <Star className="w-4 h-4 fill-amber-300" />
+                  <span>{game.rating.toFixed(1)} / 5.0</span>
+                </div>
+              </>
+            )}
           </div>
         </div>
       </div>
@@ -551,15 +556,21 @@ export const GameDetailClient: React.FC<GameDetailClientProps> = ({
         className="fixed bottom-3 left-3 right-3 z-40 sm:hidden glass-dock-2 p-2.5 rounded-2xl flex items-center gap-2"
         style={{ paddingBottom: "max(0.6rem, env(safe-area-inset-bottom))" }}
       >
-        <a
-          href={game.contactUrl || "https://apps.apple.com"}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex-1 py-3 px-4 rounded-xl font-bold text-xs text-white glass-btn-primary active:scale-95 flex items-center justify-center gap-1.5 uppercase font-gaming truncate"
-        >
-          <Apple className="w-4 h-4 shrink-0" />
-          <span className="truncate">MỞ APP STORE</span>
-        </a>
+        {game.contactUrl && (
+          <a
+            href={game.contactUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-1 py-3 px-4 rounded-xl font-bold text-xs text-white glass-btn-primary active:scale-95 flex items-center justify-center gap-1.5 uppercase font-gaming truncate"
+          >
+            {game.contactLabel ? (
+              <Download className="w-4 h-4 shrink-0" />
+            ) : (
+              <Apple className="w-4 h-4 shrink-0" />
+            )}
+            <span className="truncate">{game.contactLabel || "MỞ APP STORE"}</span>
+          </a>
+        )}
 
         <button
           type="button"

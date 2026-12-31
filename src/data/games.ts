@@ -12,6 +12,106 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "counter-flame",
+    "slug": "counter-flame",
+    "title": "Counter Flame",
+    "category": "Di động",
+    "genre": "FPS Chiến Thuật 5v5",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "Game bắn súng chiến thuật 5v5 trên mobile với đấu rank, đấu tay đôi, chợ skin và chống cheat tức thì; bản tích hợp mở khóa Chams, ESP, Aimbot, Silent Aim, AimKill và Kho Skin VIP 409 skin.",
+    "fullDescription": "CounterFlame là tựa game bắn súng chiến thuật 5v5 trên Android và iOS với các chế độ đấu rank, đấu tay đôi, chợ giao dịch skin giữa người chơi và hệ thống chống cheat tức thì. Bản tích hợp dành cho iOS bổ sung bộ công cụ toàn diện: Chams 3D/X-Ray, ESP & Aim cho bot, Aimbot, Silent Aim 360°, AimKill tự khóa, bộ tinh chỉnh chiến đấu (no recoil, no spread, rapid fire), thay đổi góc nhìn/FOV/FPS 144, cùng Kho Skin VIP 409 skin với Blue Gem, Fade, Doppler và StatTrak.",
+    "coverImage": "/images/counter-flame/counter-flame-icon.png",
+    "bannerImage": "/images/counter-flame/counter-flame-banner.jpg",
+    "gallery": [
+      "/images/counter-flame/counter-flame-banner.jpg"
+    ],
+    "isHot": false,
+    "version": "v1.5.1",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "ScarletWork",
+    "status": "Mới Cập Nhật",
+    "features": [
+      "Chams & ESP: Chams 3D Xuyên Tường",
+      "Chams & ESP: Chams X-Ray",
+      "Chams & ESP: Check Tường Đổi Màu",
+      "Chams & ESP: Kiểu Chams: Đặc Xuyên Tường (Rõ Nhất) / X-Ray / Viền X-Ray / Đặc Thường",
+      "Chams & ESP: Hiện Địch Ở Xa (Tượng 3D)",
+      "Chams & ESP: ESP Tên, Máu, Mũi Tên & Sóng Âm",
+      "Chams & ESP: Màu Chams: Đỏ / Xanh (Chuẩn) / Cyber Hồng / Xanh / Băng Giá / Hoàng Kim Gold / Tím Huyền Ảo / Trắng Nhiệt VIP / Nhịp Thở Neon / Cầu Vồng RGB",
+      "Chams & ESP: Chams Đồng Đội",
+      "Chams & ESP: Tâm Chữ Thập Giữa Màn",
+      "Chams & ESP: ESP & Aim Cả Bot",
+      "Chams & ESP: HUD Báo Địch Lộ & Aim",
+      "Ngắm (Aim): Aimbot",
+      "Ngắm (Aim): Vị Trí Ngắm: Đầu (Head) / Cổ (Neck) / Ngực (Chest) / Thông Minh (Tự Chọn)",
+      "Ngắm (Aim): Check Tường (Wall Check)",
+      "Ngắm (Aim): Bỏ Qua Địch Đã Hạ Gục",
+      "Ngắm (Aim): Silent Aim",
+      "Ngắm (Aim): Silent Aim 360° (Bỏ Giới Hạn FOV)",
+      "Ngắm (Aim): Silent Wallbang",
+      "Ngắm (Aim): AimKill Tự Khóa & Xả Đạn",
+      "Ngắm (Aim): Kéo Tâm Khi AimKill",
+      "Ngắm (Aim): Chế Độ AimKill: Xả Full Tốc Súng / Bắn Loạt 3 Viên / Bắn Tỉa Chuẩn Xa",
+      "Ngắm (Aim): Bù Giật AimKill",
+      "Ngắm (Aim): Tự Dừng Khi Bắn (Auto Stop)",
+      "Ngắm (Aim): Chế Độ Kích Hoạt Aim: Khi Bấm Bắn / Tự Động Trong FOV / Khi Bắn Hoặc Ngắm Scope",
+      "Ngắm (Aim): Vòng Tròn FOV",
+      "Ngắm (Aim): Bán Kính FOV",
+      "Ngắm (Aim): Độ Mượt Kéo Tâm",
+      "Ngắm (Aim): Aim Scope Sniper",
+      "Ngắm (Aim): Dự Đoán Hướng Chạy (Lead)",
+      "Chiến Đấu: Khử Giật (No Recoil)",
+      "Chiến Đấu: Đạn Chụm Tâm (No Spread)",
+      "Chiến Đấu: Bắn Nhanh (Rapid Fire)",
+      "Chiến Đấu: Nạp Đạn & Rút Súng Nhanh",
+      "Chiến Đấu: Di Chuyển Tối Đa Khi Ngắm Scope",
+      "Chiến Đấu: Đạn Vô Hạn (Phòng Tập & Đấu Bot)",
+      "Chiến Đấu: Chống Flash (No Flash)",
+      "Chiến Đấu: Xóa Khói (No Smoke)",
+      "Chiến Đấu: Bỏ Viền Ống Ngắm Sniper",
+      "Chiến Đấu: Radar Hiện Địch",
+      "Chiến Đấu: Viền Sáng Quanh Địch",
+      "Chiến Đấu: Hiện Quỹ Đạo Ném Lựu Đạn",
+      "Hiển Thị & Di Chuyển: Tăng FOV Góc Nhìn",
+      "Hiển Thị & Di Chuyển: Góc Nhìn Thứ 3 (Third Person)",
+      "Hiển Thị & Di Chuyển: Tự Nhảy Liên Tục (Bhop)",
+      "Hiển Thị & Di Chuyển: Không Chậm Khi Bị Bắn (No Tag)",
+      "Hiển Thị & Di Chuyển: Tăng Tốc Độ Chạy (Phòng Tập & Đấu Bot)",
+      "Hiển Thị & Di Chuyển: Mở Khóa FPS: 60 FPS / 120 FPS / 144 FPS",
+      "Hiển Thị & Di Chuyển: Tăng Tốc Độ Game (Phòng Tập & Đấu Bot)",
+      "Kho Skin VIP: 255 Súng · 117 Dao · 35 Găng · 2 Nhân Vật (Tổng 409 Skin)",
+      "Kho Skin VIP: Lọc Theo Loại: Súng Đang Cầm / Tất Cả Súng (255) / Dao (117) / Găng Tay / Nhân Vật (2) / Toàn Bộ 409 Skin",
+      "Kho Skin VIP: Lọc Theo Hạng: Tất Cả Hạng / ★ SSS Siêu Phẩm (82) / ★ SS Huyền Thoại (74) / ★ S Cực Đẹp (57)",
+      "Kho Skin VIP: Ép Skin Lên Súng Đang Cầm",
+      "Kho Skin VIP: Đổi Mẫu Dao: Karambit / Dao Bướm (Butterfly) / M9 Bayonet / Bayonet / Talon / Skeleton / Kukri / Flip Knife / Gut Knife / Huntsman / Shadow Daggers / Stiletto / Nomad / Paracord / Bowie / Falchion / Navaja / Ursus / Classic Knife / Survival Knife",
+      "Kho Skin VIP: Pattern Seed: Giữ Seed Tự Chỉnh / #661 Blue Gem (AK) / #387 Blue Gem (Karambit) / #763 Full Fade 100% / #417 Doppler VIP / #0 Mặc Định",
+      "Kho Skin VIP: Áp Dụng Cho Phe: Cả 2 Phe (CT & TR) / Chỉ Phe CT / Chỉ Phe TR",
+      "Kho Skin VIP: StatTrak Đếm Mạng",
+      "Kho Skin VIP: Trang Bị Full Set VIP (Súng + Dao + Găng + Nhân Vật)"
+    ],
+    "systemRequirements": {
+      "os": "iOS 13.0 trở lên / iPadOS 13.0+",
+      "processor": "Apple A11 Bionic trở lên",
+      "memory": "Tối thiểu 3 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 4 GB dung lượng trống"
+    },
+    "contactUrl": "https://counterflame.com/en/download",
+    "contactLabel": "Tải Game",
+    "tags": [
+      "Counter Flame",
+      "CounterFlame",
+      "FPS 5v5",
+      "CS2 Mobile",
+      "Chams",
+      "Aimbot",
+      "Kho Skin VIP"
+    ]
+  },
+  {
     "id": "quac-quac-chien-binh",
     "slug": "quac-quac-chien-binh",
     "title": "Quác Quác Chiến Binh",
@@ -2072,6 +2172,7 @@ export function getCatalogGames(): CatalogGameItem[] {
     developer: g.developer,
     status: g.status,
     contactUrl: g.contactUrl,
+    contactLabel: g.contactLabel,
     views: g.views,
     searchIndex: buildSearchIndex([
       g.title,
@@ -2103,6 +2204,7 @@ export function toGameDetailItem(g: Game): GameDetailItem {
     status: g.status,
     features: g.features,
     contactUrl: g.contactUrl,
+    contactLabel: g.contactLabel,
     ...(g.contactChannels ? { contactChannels: g.contactChannels } : {}),
   };
 }
@@ -2155,7 +2257,7 @@ export function getRelatedGames(current: Game, limit = 8): RelatedGameItem[] {
         score += 4;
       }
       if (candidate.isHot) score += 3;
-      score += candidate.rating;
+      score += candidate.rating ?? 0;
 
       return { candidate, score };
     })
