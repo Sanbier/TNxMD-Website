@@ -12,6 +12,73 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "soul-knight-prequel-global",
+    "slug": "soul-knight-prequel-global",
+    "title": "Soul Knight Prequel (Global)",
+    "category": "Di động",
+    "genre": "Nhập Vai Hành Động ARPG Pixel",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "Phiêu lưu hành động ARPG pixel đỉnh cao trong thế giới Soul Knight bản Global với bộ công cụ chiến đấu toàn diện, auto dungeon Pandora, loot đồ đỏ và tối ưu đồ họa.",
+    "fullDescription": "Soul Knight Prequel (Global) đưa người chơi vào thế giới pixel hoài cổ đầy cuốn hút với lối chơi cày cuốc ARPG chặt chém thời gian thực. Bản tích hợp cao cấp hỗ trợ đầy đủ 6 phân hệ tính năng: từ bất tử, no CD, one hit, tùy chỉnh sát thương đến tự động tele, auto đánh, tự nhặt trang bị Thái Cổ/Viễn Cổ/Tai Họa, vượt ải Pandora cấp tốc và công cụ tối ưu FPS mượt mà cho mọi dòng máy iOS.",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/c8/42/f2c84201-46e0-5b89-1fa9-19759bc22c38/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.jpg",
+    "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/3c/5f/c73c5fe5-55a7-6c21-6bcb-6b40358320b5/ios_2796_1290__U4e2d_U82f1_U8d8a-_U82f1.jpg/1920x1920bb.jpg",
+    "gallery": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/3c/5f/c73c5fe5-55a7-6c21-6bcb-6b40358320b5/ios_2796_1290__U4e2d_U82f1_U8d8a-_U82f1.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/94/37/349437f3-926f-3139-5ea0-c4f1cbae8848/1.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/2a/58/4c2a5823-3b72-9ff4-0b44-059b84835da0/2.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/9c/58/a09c58f2-2c89-b1e8-d38a-b6d93aface79/4.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/4f/b2/b44fb2e7-9157-c26f-bcaa-18da7897d79b/3.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/66/ca/1866cab4-e45b-0fc5-e2a5-6b297b844994/6.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/8b/80/418b800d-68e4-d961-5c4d-75d5b26a9af2/5.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/35/c0/6135c07f-b6b3-65ab-31e7-d549ec01ef72/1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/64/cb/9a64cb74-676c-929d-bd00-fab7a51c94a5/_U523a_U5ba2.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/ea/98/f5ea98ed-b7a1-070a-d4f1-179d6c940fca/_U98ce_U66b4_U5c04_U624b.png/1920x1920bb.jpg"
+    ],
+    "isHot": true,
+    "rating": 4.7,
+    "version": "v1.14.0",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "ChillyRoom Inc.",
+    "status": "HOT",
+    "features": [
+      "Chiến Đấu: Bất Tử, No CD, Tầm Đánh Toàn Màn Hình, Vô Hạn Mana",
+      "Chiến Đấu: Tùy Chỉnh Mức Dame, One Hit 1 HP, Tốc Đánh x100.0, Tốc Chạy x2.0, Tốc Game x2.0",
+      "Tự Động: Tự Tele Độc Lập (30ms), Tự Diệt Toàn Bộ Quái MAX Độc Lập",
+      "Tự Động: Tự Đánh (Nhịp 120ms, Giữ 40ms), Tự Xuất Kỹ Năng (Nhịp 2.0s)",
+      "Tự Động: Tự Nhặt & Bộ Lọc Loot Thông Minh (Chỉ Thu Thập Đồ Cam + Đỏ)",
+      "Tự Động: Phân Loại Cao Cấp Chỉ Loot Trang Bị Viễn Cổ / Thái Cổ / Tai Họa & Lưu Cài Đặt",
+      "Dungeon: Hiển Thị Quái Vật, Bộ Lọc Chỉ Hiện Boss, Tự Động Vượt Ải Nhanh (Pandora Lv6 1–1000 Lượt)",
+      "Dungeon: Tùy Chỉnh Trễ Dungeon (20.8s), Hỗ Trợ Map Thường (Đồng Cỏ Phía Nam), Tự Vào Map",
+      "Dungeon: Auto Bug Logic 2 (1–1000 Boss, Delay 0.1s), Auto Pandora & Auto Pandora VIP",
+      "Dungeon: Di Chuyển Xuyên Tường (Noclip), Dừng Sương Mù & Xóa Toàn Bộ Sương Che",
+      "Setup Duyên: Tự Thu Thập Duyên Thường, Kỹ Năng Duyên, Duyên Trong Mơ, Lọc Phẩm Cấp (Lam, Cam, Đỏ)",
+      "Setup Duyên: Quét Bộ Nhớ Danh Sách Duyên Thực Thời, Thu Thập Duyên Tai Họa 4 Ô Độc Quyền",
+      "Tối Ưu: Tự Động Theo Cấu Hình Máy, Chế Độ Máy Yếu, Giảm Render (0.6), Giảm Texture, Xóa Map, Ẩn Quái",
+      "Tối Ưu: Preset Wave Lớn (Low + 55% + 30 FPS + Mid1 + Ẩn), Kiểm Tra Sửa Lag, Quản Lý Hook Log & Log Vàng",
+      "Phòng Lab: Xả Trang Bị Scene Thực Tế, Tùy Biến Chu Kỳ Nguyên Liệu, Thử Nghiệm Số Lượng 999,999"
+    ],
+    "systemRequirements": {
+      "os": "iOS 15.0 trở lên / iPadOS 15.0+",
+      "processor": "Apple A11 Bionic trở lên",
+      "memory": "Tối thiểu 3 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 3.5 GB dung lượng trống"
+    },
+    "contactUrl": "https://apps.apple.com/us/app/soul-knight-prequel/id6469258709?l=vi",
+    "tags": [
+      "Soul Knight Prequel",
+      "Global",
+      "ARPG",
+      "Pixel Art",
+      "ChillyRoom",
+      "Auto Loot",
+      "Pandora VIP"
+    ]
+  },
+  {
     "id": "crossfire-legends",
     "slug": "crossfire-legends",
     "title": "Crossfire: Legends (CFL)",
@@ -34,12 +101,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/ca/e7/8ccae779-f2cb-9791-c713-f20b7f46ee7d/6.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/b0/f9/41b0f9a9-49dd-923a-234d-46b537ea9f53/7.png/1920x1920bb.jpg"
     ],
-    "isHot": false,
+    "isHot": true,
     "rating": 4.6,
     "version": "v1.0.21",
     "releaseDate": "Mới Cập Nhật",
     "developer": "VNG CORPORATION",
-    "status": "Mới Cập Nhật",
+    "status": "HOT",
     "features": [
       "Hiển Thị (ESP): Bật ESP",
       "Hiển Thị (ESP): Thanh Máu",
@@ -363,12 +430,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/3e/42/683e42b0-2438-0358-be22-8648b69dcfc9/04-2622x1206-VN.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/93/74/37937425-a570-dad9-016d-58c44d88e35f/05-2622x1206-VN.jpg/1920x1920bb.jpg"
     ],
-    "isHot": false,
+    "isHot": true,
     "rating": 4.9,
     "version": "v1.1.6",
     "releaseDate": "Mới Cập Nhật",
     "developer": "NEW LIGHT ENTERTAINMENT AND TECHNOLOGY JOINT STOCK COMPANY",
-    "status": "Mới Cập Nhật",
+    "status": "HOT",
     "features": [
       "Sinh Tồn & Sát Thương: One-Hit Kill Bão Hòa HP Thật",
       "Sinh Tồn & Sát Thương: Nhân Sát Thương Phe Ta",
@@ -441,12 +508,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/c9/ab/efc9abf1-9b45-5c9d-bac6-165c841f479c/Copy_of_5._2778-1284-Lee_Sin_vi_VN.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/8e/25/228e2598-27c2-3126-a208-ef9dee154b8b/Copy_of_6._2778-1284-Seraphine_vi_VN.jpg/1920x1920bb.jpg"
     ],
-    "isHot": false,
+    "isHot": true,
     "rating": 3.7,
     "version": "v7.3.0",
     "releaseDate": "Mới Cập Nhật",
     "developer": "VNG CORPORATION",
-    "status": "Mới Cập Nhật",
+    "status": "HOT",
     "features": [
       "Map Sáng",
       "Cam Xa",
@@ -1126,12 +1193,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/19/c4/5a19c439-da02-ccbe-bc1c-c2e7ac2f7326/F7_1.png/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/0f/33/540f33d0-ce76-e9fe-08af-2f429563323b/F8_1.png/1920x1920bb.jpg"
     ],
-    "isHot": false,
+    "isHot": true,
     "rating": 4.5,
     "version": "v2.13.0",
     "releaseDate": "Mới Cập Nhật",
     "developer": "Novabits Ltd",
-    "status": "Mới Cập Nhật",
+    "status": "HOT",
     "features": [
       "Hỗ Trợ Ngắm & Không Giật: Hiện Nút Nổi Auto Aim Ngoài Màn Hình",
       "Hỗ Trợ Ngắm & Không Giật: Auto Aim Tự Động (Nhấn Là Aim)",
@@ -1295,12 +1362,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/19/46/8c1946e0-e02c-9a9b-054b-043dc6465d71/7.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/93/0c/8d930c5f-6ff3-b9a2-95cb-bff7887c1b69/5.jpg/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v1.56.0.28511",
     "releaseDate": "Mới Cập Nhật",
     "developer": "VNG CORPORATION",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Động Cơ & Lái: Cường Hóa Động Cơ & Gia Tốc Xe (Tùy Chỉnh Hệ Số 1.0x – 2.5x)",
       "Động Cơ & Lái: Giữ Tốc Độ Tối Đa Khi Vào Cua Gắt, Chống Tụt Tốc",
@@ -1356,12 +1423,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/58/96/655896e5-6d64-9f4f-28e3-9d70cfe2ed69/3.png/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/79/bb/eb79bb6e-bf30-151d-c2a4-5e42ee521d5b/2.png/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.8,
     "version": "v1.4.5",
     "releaseDate": "Mới Cập Nhật",
     "developer": "Gzone Group Company Limited",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Hạ Gục Mục Tiêu 1 Đòn (Diệt Quái Tức Thì Với 1 Chạm)",
       "Bật Tăng Sát Thương & Hệ Số Nhân Sát Thương (x10)",
@@ -1414,12 +1481,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/09/66/3d09664d-a996-a48d-405d-a0dee700d7b8/ASO_EN_IOS_shot4.png/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/99/a8/4c99a809-d1dd-4252-0fbb-7062ba951379/ASO_EN_IOS_shot5.png/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v1.2.4",
     "releaseDate": "Mới Cập Nhật",
     "developer": "Teamsparta Inc.",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Chiến Đấu & Phòng Thủ: Hạ Gục 1 Đòn & Hệ Số Nhân Sát Thương (1x–100x)",
       "Chiến Đấu & Phòng Thủ: 100% Bạo Kích & Cường Hóa Kỹ Năng Phép Thuật",
@@ -1583,12 +1650,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/62/1d/d5621d57-94fa-96ff-c27b-d3c603184440/6.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/cb/40/49cb40a8-5f11-2b40-8da5-9de335869d57/4.jpg/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v1.14.0",
     "releaseDate": "Mới Cập Nhật",
     "developer": "ChillyRoom Inc. / Banking Technology",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Chiến Đấu: Bất Tử, No CD, Tầm Đánh Toàn Màn Hình, Vô Hạn Mana",
       "Chiến Đấu: Tùy Chỉnh Mức Dame, One Hit 1 HP, Tốc Đánh x100.0, Tốc Chạy x2.0, Tốc Game x2.0",
@@ -1646,12 +1713,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/e5/c5/d8e5c5bc-5b0d-0a3f-19cd-e281c70934e7/2.png/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/87/57/94875755-1911-7a05-e164-a5240e5343c7/_U538b_U7f29.png/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v1.0.74",
     "releaseDate": "Mới Cập Nhật",
     "developer": "Hainan Mengxing Technology Co.,Ltd",
-    "status": "HOT",
+    "status": "Mới Cập Nhật",
     "features": [
       "Tự Dẫn Đạn Chuẩn Xác (Không Xoay Màn Hình)",
       "Tự Xoay Tâm Ngắm (Tự Động Khóa Mục Tiêu)",
@@ -1702,12 +1769,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/c2/37/3ac237e2-60a9-76dd-7422-59ebd33bf88d/03.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/c8/da/4bc8da9f-216c-f496-c89a-227910c7e734/04.jpg/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.8,
     "version": "v1.0",
     "releaseDate": "Mới Cập Nhật",
     "developer": "CMN VIETNAM ONLINE JOINT STOCK COMPANY",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Hạ Địch 1 Chạm (One-Hit KO)",
       "Khuếch Đại Hệ Số Sát Thương Đột Phá",
@@ -1862,12 +1929,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/1c/4f/b51c4f67-c03c-e23f-d3a6-8c0467a87c4a/3.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/16/f9/2316f9ac-c387-5d76-98bd-3859f16847d3/4.png/1920x1920bb.png"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v1.64.1.14",
     "releaseDate": "Mùa Giải Mới",
     "developer": "Vietnam Esports and Entertainment Joint Stock Company",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Mở Rộng Bản Đồ Toàn Cảnh (Góc Nhìn Radar Chiến Thuật)",
       "Định Vị Tầm Nhìn Thực (Hiển Thị Vị Trí Tướng Địch & Rừng)",
@@ -1915,12 +1982,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/3d/e7/4c3de7ad-e945-4037-b1e7-0d03a84c1389/5.png/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf/19/3c/bf193c7b-b932-d3db-14ce-16b564f30b6b/1.png/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.8,
     "version": "v1.491.001",
     "releaseDate": "Mới Cập Nhật",
     "developer": "MOMEND GAMES TEKNOLOJI ANONIM SIRKETI",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Bất Tử Khóa Giáp & Máu Robot",
       "Kỹ Năng Hỏa Lực Không Hồi Chiêu (0s Cooldown)",
@@ -1968,12 +2035,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/25/e9/2625e9e4-5c0e-f148-fcee-6d042295da52/4.jpg/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/9a/58/779a5844-4cef-4f88-5f41-76075cc94e4d/6.jpg/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v3.9.0",
     "releaseDate": "Mới Cập Nhật",
     "developer": "ChillyRoom Inc.",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Tùy Biến Tài Nguyên & Cửa Hàng Khả Dụng Có Lưu",
       "Mở Khóa Toàn Bộ Skin Trang Phục, Tướng & Thú Cưng Pet",
@@ -2018,12 +2085,12 @@ export const GAMES: Game[] = [
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/9a/c8/f49ac87c-5d9a-d0da-020a-301d4070f96b/cd_1000_en_1290x2796_ios6.9_hms_260819-3.png/1920x1920bb.jpg",
       "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/9b/19/129b19a6-2a6d-ec8e-133c-946131ae1f28/cd_1000_en_1290x2796_ios6.9_hms_260819-4.png/1920x1920bb.jpg"
     ],
-    "isHot": true,
+    "isHot": false,
     "rating": 4.8,
     "version": "v2.25.1",
     "releaseDate": "Mới Cập Nhật",
     "developer": "Game Duo Co.,Ltd.",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Mở Khóa Toàn Bộ Mua Sắm Miễn Phí (Free Shop)",
       "Tùy Chọn Bơm & Khóa Tài Nguyên Khả Dụng Có Lưu Dữ Liệu"
@@ -2066,12 +2133,12 @@ export const GAMES: Game[] = [
     ],
     "videoUrl": "/videos/au-2-audition-mobile.mp4",
     "videoPoster": "/videos/au-2-audition-mobile-poster.jpg",
-    "isHot": true,
+    "isHot": false,
     "rating": 4.9,
     "version": "v23.5",
     "releaseDate": "Mới Cập Nhật",
     "developer": "VTC - GAME COMPANY LIMITED",
-    "status": "HOT",
+    "status": "Đang Hoạt Động",
     "features": [
       "Auto Nhảy 11 Chế Độ (Truyền Thống, BurstAu, Dynamic, Quỹ Đạo, Taiko, Bong Bóng, VOS...)",
       "Luôn Đạt Perfect Tuyệt Đối & Giữ Chuỗi Combo Showtime",
@@ -2174,24 +2241,24 @@ export function getAllGameSlugs(): string[] {
 
 const TOP_6_HERO_CONFIG: Array<Omit<HeroGameItem, "coverImage" | "version">> = [
   {
-    slug: "zingspeed-mobile",
-    displayTitle: "ZingSpeed Mobile",
-    collapsedPos: "50% 42%",
-    activePos: "50% 44%",
+    slug: "crossfire-legends",
+    displayTitle: "Crossfire: Legends",
+    collapsedPos: "50% 45%",
+    activePos: "50% 45%",
     baseScale: 1.04,
   },
   {
-    slug: "mini-world-royale",
-    displayTitle: "Mini World Royale",
-    collapsedPos: "54% 45%",
-    activePos: "50% 48%",
+    slug: "riorise-tro-choi-cua-cuoc-song",
+    displayTitle: "RioRise",
+    collapsedPos: "50% 45%",
+    activePos: "50% 45%",
     baseScale: 1.04,
   },
   {
-    slug: "lien-quan-mobile",
-    displayTitle: "Liên Quân Mobile",
-    collapsedPos: "74% 42%",
-    activePos: "50% 46%",
+    slug: "soul-knight-prequel-global",
+    displayTitle: "Soul Knight Prequel",
+    collapsedPos: "50% 45%",
+    activePos: "50% 45%",
     baseScale: 1.04,
   },
   {
@@ -2202,18 +2269,18 @@ const TOP_6_HERO_CONFIG: Array<Omit<HeroGameItem, "coverImage" | "version">> = [
     baseScale: 1.04,
   },
   {
-    slug: "soul-knight-prequel",
-    displayTitle: "Kỵ Sĩ Nguyên Khí",
-    collapsedPos: "48% 48%",
-    activePos: "50% 48%",
-    baseScale: 1.05,
+    slug: "toc-chien",
+    displayTitle: "LMHT: Tốc Chiến",
+    collapsedPos: "50% 45%",
+    activePos: "50% 45%",
+    baseScale: 1.04,
   },
   {
-    slug: "dau-nho-noi-gian",
-    displayTitle: "Đậu Nhỏ Nổi Giận",
-    collapsedPos: "45% 42%",
-    activePos: "50% 44%",
-    baseScale: 1.22,
+    slug: "duck-survival-dai-chien-zombie",
+    displayTitle: "Duck Survival",
+    collapsedPos: "50% 45%",
+    activePos: "50% 45%",
+    baseScale: 1.04,
   },
 ];
 
