@@ -12,6 +12,81 @@ export { DEFAULT_CONTACT_CHANNELS };
 
 export const GAMES: Game[] = [
   {
+    "id": "crossfire-legends",
+    "slug": "crossfire-legends",
+    "title": "Crossfire: Legends (CFL)",
+    "category": "Di động",
+    "genre": "FPS Đấu Đội / Sinh Tồn Zombie",
+    "platforms": [
+      "iOS",
+      "iPadOS"
+    ],
+    "shortDescription": "FPS kinh điển trở lại trên mobile với C4 Kinh Điển 5v5, Zombie và đấu đội; bản tích hợp mở khóa ESP, Aimbot, Không Giật Súng, Silent Aim, Mod Skin và tiện ích tăng tốc.",
+    "fullDescription": "Crossfire: Legends (CFL) mang chất FPS kinh điển của CrossFire lên di động với chế độ C4 Kinh Điển 5v5, Zombie, đấu đội và hệ thống bản đồ huyền thoại, tối ưu điều khiển mượt mà. Bản tích hợp dành cho iOS bổ sung ESP đầy đủ (máu, khoảng cách, đường kẻ, tên, box, xương, kiểm tra vật cản), Aimbot với Không Giật Súng/Silent Aim, Mod Skin, tăng tốc chạy/nhảy cao và tùy chỉnh tâm.",
+    "coverImage": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/77/2a/ef772abf-d71f-4544-9c7a-684af2c5d961/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.jpg",
+    "bannerImage": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/81/e8/8e81e8b3-455c-3186-998a-41870ed16f74/1.png/1920x1920bb.jpg",
+    "gallery": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/81/e8/8e81e8b3-455c-3186-998a-41870ed16f74/1.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/1c/80/ea1c8016-c0c2-0650-6c49-14f81b38d118/2.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/82/1f/0c821f48-2835-8438-070f-54cdacb1e274/3.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/9f/2a/a49f2a79-d0a4-759e-e7b1-25f0cb0088ed/4.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/e1/2e/b1e12e68-6b24-fee5-f172-cab14c4d42c3/5.png/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/ca/e7/8ccae779-f2cb-9791-c713-f20b7f46ee7d/6.jpg/1920x1920bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/b0/f9/41b0f9a9-49dd-923a-234d-46b537ea9f53/7.png/1920x1920bb.jpg"
+    ],
+    "isHot": false,
+    "rating": 4.6,
+    "version": "v1.0.21",
+    "releaseDate": "Mới Cập Nhật",
+    "developer": "VNG CORPORATION",
+    "status": "Mới Cập Nhật",
+    "features": [
+      "Hiển Thị (ESP): Bật ESP",
+      "Hiển Thị (ESP): Thanh Máu",
+      "Hiển Thị (ESP): Khoảng Cách",
+      "Hiển Thị (ESP): Đường Kẻ",
+      "Hiển Thị (ESP): Tên Người Chơi",
+      "Hiển Thị (ESP): Hộp Kín (Box)",
+      "Hiển Thị (ESP): Bỏ Qua Đồng Đội",
+      "Hiển Thị (ESP): Kiểm Tra Vật Cản",
+      "Hiển Thị (ESP): Đếm Đối Thủ",
+      "Hiển Thị (ESP): Vẽ Xương",
+      "Hiển Thị (ESP): Tắt Toàn Bộ Hiển Thị & Chức Năng",
+      "Aimbot: Bật Aimbot",
+      "Aimbot: Không Giật Súng",
+      "Aimbot: Aim Silent",
+      "Aimbot: Vị Trí Ngắm: Đầu / …",
+      "Aimbot: Kiểu Kích Hoạt: Luôn Luôn / …",
+      "Aimbot: FOV (Phạm Vi)",
+      "Mod Skin: Bật Mod Skin",
+      "Mod Skin: Chọn Skin (Cầm Súng Để Chọn Skin)",
+      "Mod Skin: Cận Chiến: Dagger / …",
+      "Mod Skin: Tự Áp Dụng Khi Đổi Súng",
+      "Mod Skin: Áp Dụng Skin Mới Nhất",
+      "Mod Skin: Khôi Phục Súng Mặc Định",
+      "Tiện Ích & Tâm Ngắm: Chạy Nhanh (1.0x – 3.0x)",
+      "Tiện Ích & Tâm Ngắm: Nhảy Cao (1.0x – 5.0x)",
+      "Tiện Ích & Tâm Ngắm: Tâm Cộng (Chỉnh Kích Thước)"
+    ],
+    "systemRequirements": {
+      "os": "iOS 15.0 trở lên / iPadOS 15.0+",
+      "processor": "Apple A12 Bionic trở lên",
+      "memory": "Tối thiểu 4 GB RAM",
+      "graphics": "Apple GPU tích hợp Metal",
+      "storage": "Tối thiểu 5 GB dung lượng trống"
+    },
+    "contactUrl": "https://apps.apple.com/vn/app/crossfire-legends/id6748588650?l=vi",
+    "tags": [
+      "Crossfire: Legends",
+      "CFL",
+      "FPS Mobile",
+      "C4",
+      "Zombie",
+      "ESP",
+      "Aimbot"
+    ]
+  },
+  {
     "id": "counter-flame",
     "slug": "counter-flame",
     "title": "Counter Flame",
