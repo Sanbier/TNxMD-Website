@@ -5,6 +5,7 @@ import { Footer } from "@/components/Footer";
 import { MobileBottomDock } from "@/components/MobileBottomDock";
 import { ToastProvider } from "@/components/Toast";
 import { ViewportZoomLock } from "@/components/ViewportZoomLock";
+import { IntroVideoGate } from "@/components/IntroVideoGate";
 import "./globals.css";
 
 const beVietnamPro = Be_Vietnam_Pro({
@@ -99,6 +100,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-[#030407] pb-20 sm:pb-0 text-slate-100 flex flex-col antialiased selection:bg-blue-500/35 selection:text-white font-sans">
         <ViewportZoomLock />
+        <IntroVideoGate />
 
         {/* Fixed Multi-Radial Aurora Light Stage (0 Gaussian Blur Passes, powers real Glassmorphism 2.0 refraction) */}
         <div

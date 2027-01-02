@@ -73,6 +73,7 @@ git push -u origin main
   - `ImageLightbox.tsx`, `Badge.tsx`, `Toast.tsx`, `ScrollToTopButton.tsx`: Thành phần giao diện phụ trợ.
 
 ### C. Cấu hình quan trọng cần nhớ khi sửa
+- **Video intro toàn trang:** component `src/components/IntroVideoGate.tsx` (gắn trong `src/app/layout.tsx`) tự phát `/videos/tnxmd-intro.mp4` mỗi lần tải trang, hiện nút **“Bỏ qua video”** sau 5 giây (`SKIP_AFTER_SECONDS`), và không lặp lại khi điều hướng giữa các trang nội bộ. Muốn đổi video: ghi đè `public/videos/tnxmd-intro.mp4` (H.264/AAC, `+faststart`) + poster `public/videos/tnxmd-intro-poster.jpg`.
 - **Ảnh ngoài (External Images):** File `next.config.ts` hiện chỉ cho phép `images.remotePatterns` từ `**.mzstatic.com`.
   - Khi thêm ảnh game mới:
     1. Cách tốt nhất: đặt ảnh vào thư mục `public/images/...` rồi dùng đường dẫn `/images/...`, **HOẶC**
